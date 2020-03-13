@@ -5,7 +5,8 @@ The core premise behind this is the fact that SuperGiantGames' lua allows us to 
 All of their games since `Transistor` have a certain lua or lua parsed script file which imports and uses a lot of other scripts.   
 * Transistor: `AllCampaignScripts.txt`
 * Pyre: `Campaign.lua`
-* HADES: `RoomManager.lua`
+* HADES: `RoomManager.lua`    
+
 We can add this keyword to the end of that script in order to load our mods!    
 The only challenge is implementing all our desired changes from outside of the source. (see [Limitations](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification#limitations))
 
