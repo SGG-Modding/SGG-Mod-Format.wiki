@@ -70,7 +70,7 @@ end
 ```
 (Makes it so it always displays the chamber counter during runs in HADES)
 
-You can also modify `{...}` (varargs passed to the original function) during the overwritten function to change the behaviour when passed into the original function call.
+You can also modify `{...}` (varargs passed to the original function) during the overwritten function to change the behaviour when passed into the original function call.    
 For maximum compatibility this should not change the type of any arguments so potential future operations do not cause exceptions or cascading errors.
 
 For example:
