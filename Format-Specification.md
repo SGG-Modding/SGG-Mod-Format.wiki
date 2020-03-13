@@ -1,4 +1,8 @@
+Mods of this format should ideally assume that they will be placed inside `Mods` folder in `Content/Scripts`
+
 ## Import Header
+The import header is to tell the future mod loader how to treat this file
+
 The mod should begin with a comment that specifies that it is a mod of this format       
 > -- IMPORT @ DEFAULT    
  
@@ -19,7 +23,14 @@ Will be relevant later for use with future modloader, ignore for now
 
 ## Instructions
 
-Not essential but this section can contain moderate size multiline comments explaining how to install, configure, and utilise the mod (perhaps linking to resources)
+Not essential but this section can contain moderate size multiline comments explaining how to install, configure, and utilise the mod (perhaps linking to resources)   
+For example:
+```lua
+--[[
+To install this mod place it inside Content/Scripts/Mods and
+add "Import "Mods/MyModName.lua"" to the end of "RoomManager.lua" Or use the mod loader at LINK
+]]
+```
 
 ## Local Config
 
@@ -37,15 +48,38 @@ This design pattern should be used if
 * You are editing a function from the base files (or any global function) and
 * Your change to the base function can happen strictly **before** or **after** its original call context
 
-Then you can create a bunch of local copies of these base functions and then override the global function.    
+Then you can create a bunch of local copies of these base functions and then override the global function.     
+```lua
+local baseBaseFunctioNCall = BaseFunctionCall -- local copy of the base function
+function BaseFunctionCall( ... ) -- overwrite the base function (global)
+	PREPROCESS_BaseFunctionCall( ... ) -- your code here to be executed BEFORE the original call
+	baseBaseFunctionCall( ... ) -- call the copied base function so its original behaviour is preserved
+        POSTPROCESS_BaseFunctionCall( ... ) -- your code here to be executed AFTER the original call
+end
+```
+
+Doing this means that you can add a behaviour to a function call without overwriting the function, this makes your edit more compatible with patches to the game and other mods.   
+
 For example:
 ```lua
-local baseShowHealthUI = ShowHealthUI -- local copy of the base function ShowHealthUI
-function ShowHealthUI() -- overwrite the base function (global)
-	ShowDepthCounter()
-	baseShowHealthUI() -- call the copied base function so its original behaviour is preserved
+local baseShowHealthUI = ShowHealthUI
+function ShowHealthUI()
+	ShowDepthCounter() 
+	baseShowHealthUI()
 end
 ```
 (Makes it so it always displays the chamber counter during runs in HADES)
 
-Doing this means that you can add a behaviour to a function call without overwriting the function, this makes your edit more compatible with patches to the game and other mods.
+You can also modify `{...}` (varargs passed to the original function) during the ovewritten function to change the behaviour when passed into the original function call; For maximum compatibility this should not change the type of the argument so potential future operations do not cause exceptions or cascading errors.
+
+For example:
+```lua
+local baseHasResource = HasResource
+function HasResource( name, amount )
+	if amount then
+		return baseHasResource( name, config.PurchaseCost*amount )
+	end
+	return baseHasResource( name, amount )
+end
+```
+(Modifies the argument `amount` before sending it back into the original function)
