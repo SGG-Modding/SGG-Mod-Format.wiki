@@ -128,4 +128,5 @@ Still it remains a priority to work around them as soon as possible.
 ## WIP
 
 * Best practices when implementing data only changes (table key merging & assignment)
-* 
+* Hook tutorial/explanation/examples
+* The Modloader itself and its Anchor/Hook insertion format
