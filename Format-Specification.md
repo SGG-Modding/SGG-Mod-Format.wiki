@@ -140,7 +140,7 @@ There are limitations to this format which will be hopefully resolved by the fut
 1. It is not possible to add your own code to the middle of an existing function without overwriting it entirely
 1. Changes to the sjson files cannot be incorporated into this format so must be modified with scripts
 1. How mods interact with eachother is dependent on the order in which they are imported    
-(mods should be able to choose other mods that they wish to be loaded after and mods they require like LOOT)
+(mods should be able to choose other mods that they wish to be loaded before and mods they require like LOOT)
 
 These issues are managable because it is relatively easy to work around them or the other methods of modding do not work any better.
 Still it remains a priority to eliminate/mitigate them as soon as possible.
