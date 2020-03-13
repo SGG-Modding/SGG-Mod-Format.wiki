@@ -1,0 +1,1 @@
+[Format](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification)
