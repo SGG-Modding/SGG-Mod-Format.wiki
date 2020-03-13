@@ -50,7 +50,7 @@ This design pattern should be used if
 
 Then you can create a bunch of local copies of these base functions and then override the global function.     
 ```lua
-local baseBaseFunctioNCall = BaseFunctionCall -- local copy of the base function
+local baseBaseFunctionCall = BaseFunctionCall -- local copy of the base function
 function BaseFunctionCall( ... ) -- overwrite the base function (global)
 	PREPROCESS_BaseFunctionCall( ... ) -- your code here to be executed BEFORE the original call
 	baseBaseFunctionCall( ... ) -- call the copied base function so its original behaviour is preserved
