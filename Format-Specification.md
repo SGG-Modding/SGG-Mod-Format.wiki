@@ -122,8 +122,8 @@ There are limitations to this format which will be hopefully resolved by the fut
 1. How mods interact with eachother is dependent on the order in which they are imported
 1. Changes to the sjson files cannot be incorporated into this format so must be modified with scripts
 
-These issues are managable because it is either rare to run into them or the other methods of modding do not work any better.
-Still it remains a priority to work around them as soon as possible.
+These issues are managable because it is relatively easy to work around them or the other methods of modding do not work any better.
+Still it remains a priority to eliminate/mitigate them as soon as possible.
 
 ## WIP
 
