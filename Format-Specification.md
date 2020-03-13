@@ -131,6 +131,7 @@ end
 1. Updates will not force reinstallation of mods (may only mean that the import statement needs to be added back)
 1. Updates will not force mods to update as often
 1. Mods do not need to include all the things that they did not edit from the base
+1. Mods can edit eachother
 
 ## Limitations
 
