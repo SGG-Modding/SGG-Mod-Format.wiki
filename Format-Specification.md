@@ -32,7 +32,7 @@ Will be relevant later for use with future modloader, ignore for now
 
 ## Instructions
 
-Not essential but this section can contain moderate size multiline comments explaining how to install, configure, and utilise the mod (perhaps linking to resources)   
+This section can contain moderate size multiline comments explaining how to install, configure, and utilise the mod (perhaps linking to resources)   
 For example:
 ```lua
 --[[
