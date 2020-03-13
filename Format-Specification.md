@@ -48,7 +48,8 @@ This design pattern should be used if
 * You are editing a function from the base files (or any global function) and
 * Your change to the base function can happen strictly **before** or **after** its original call context
 
-Then you can create a bunch of local copies of these base functions and then override the global function.     
+Then you can create a bunch of local copies of these base functions and then override their global functions.     
+So might look a bit like:    
 ```lua
 local baseBaseFunctionCall = BaseFunctionCall -- local copy of the base function
 function BaseFunctionCall( ... ) -- overwrite the base function (global)
