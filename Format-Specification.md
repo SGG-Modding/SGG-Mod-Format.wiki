@@ -7,7 +7,7 @@ All of their games since `Transistor` have a certain lua or lua parsed script fi
 * Pyre: `Campaign.lua`
 * HADES: `RoomManager.lua`    
 
-We can add this keyword to the end of that script in order to load our mods!    
+We can add an import statement to the end of that script in order to load our mods!    
 The only challenge is implementing all our desired changes from outside of the source. (see [Limitations](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification#limitations))
 
 Mods of this format should ideally assume that they will be placed inside `Mods` folder in `Content/Scripts`    
