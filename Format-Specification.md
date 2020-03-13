@@ -9,7 +9,7 @@ The mod should begin with a comment that specifies that it is a mod of this form
 _OR_   
 > -- USE @ DEFAULT
 
-`DEFAULT` can be replaced by the filename of a specific base file such as `"RoomManager.lua"`, `"Campaign.lua"` etc.   
+`DEFAULT` can be replaced by the filename of a specific base file such as `"RoomManager.lua"`       
 `IMPORT` indicates that the mod is to be loaded after that file is loaded with the `Import` keyword    
 `USE` indicates that the mod is to be loaded prior to the file with the `Using` keyword    
 
@@ -41,6 +41,20 @@ local config = {
 ```
 A table that contains all of the mod's config options easily editable by users.    
 Create global accessor functions if you want other mods to be able to change these.
+
+## Feature Control
+
+You can use config options to enable/disable features in your mod.   
+Useful if a feature relies on overwriting globals as disabling that feature could solve compatability issues   
+(should the user decide they do not want this feature or if avoiding the issue is preferable).  
+ 
+You could do something like:   
+```lua
+if config.featureXXX then
+	DeployFeatureXXX( ... ) -- Overwrite globals particular to this feature here
+end
+```
+This can get very complicated if you have features that rely on parts from other features so may require creativity in laying out your features.    
 
 ## Base Functions
 
