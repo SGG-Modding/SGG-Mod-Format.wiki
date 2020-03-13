@@ -1,4 +1,8 @@
-Mods of this format should ideally assume that they will be placed inside `Mods` folder in `Content/Scripts`
+This format allows mods to be imported rather than as replacements of the base files.
+It provides a standard by which to better integrate multiple mods together.
+
+Mods of this format should ideally assume that they will be placed inside `Mods` folder in `Content/Scripts`    
+Mods could create their own folder in `Mods` for child scripts / plugins but this is not standardised.
 
 ## Import Header
 The import header is to tell the future mod loader how to treat this file
