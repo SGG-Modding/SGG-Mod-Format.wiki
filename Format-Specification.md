@@ -44,7 +44,7 @@ Create global accessor functions if you want other mods to be able to change the
 
 ## Base Functions
 
-Every function from the base game are global meaning you can overwrite them from anywhere in the code.   
+Every function from the base game is global meaning you can overwrite them from anywhere in the code.   
 So it is possible to edit functions from the base game without having to edit those files.   
 
 There is a very particular way to do this which is optimum if:
