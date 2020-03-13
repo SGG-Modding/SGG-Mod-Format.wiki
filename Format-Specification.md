@@ -72,7 +72,12 @@ local config = {
 }
 ```
 A table that contains all of the mod's config options easily editable by users.    
+
 Create global accessor functions if you want other mods to be able to change these.
+Or if you want you can do this to let all mods access your local config:
+```lua 
+modName.config = config
+```
 
 ## Feature Control
 
