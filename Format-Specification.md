@@ -88,3 +88,6 @@ function HasResource( name, amount )
 end
 ```
 (Modifies the argument `amount` before sending it back into the original function)
+
+Remember that in lua a function has full access to the locals of its call context so you can also modify any of the local variables surrounding where this function is called.    
+Be careful if you leverage this though as sometimes a function can be called from multiple places and they are not guarenteed to have even remotely similar locals.   
