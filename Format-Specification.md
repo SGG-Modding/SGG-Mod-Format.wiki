@@ -106,7 +106,11 @@ end
 
 ## Limitations
 
+There are limitations to this format which will be hopefully resolved by the future modloader:
 1. It is not possible to delete specific hook calls from the base files or other mod files
 1. It is not possible to add your own code to the middle of an existing function without overwriting it entirely
 1. How mods interact with eachother is dependent on the order in which they are imported
 1. Changes to the sjson files cannot be incorporated into this format and must be replicated by injecting code
+
+None of these issues are particularly damning because it is either rare to run into them or the other methods of modding do not work any better. 
+Still it remains a priority to try to work around them as soon as possible.
