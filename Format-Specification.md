@@ -2,7 +2,10 @@ This format allows mods to be imported rather than as replacements of the base f
 It provides a standard by which to better integrate multiple mods together.
 
 The core premise behind this is the fact that SuperGiantGames' lua allows us to use the `Import` keyword.   
-All of their games have a certain lua script which imports and uses a lot of other scripts.    
+All of their games since `Transistor` have a certain lua or lua parsed script file which imports and uses a lot of other scripts.   
+* Transistor: `AllCampaignScripts.txt`
+* Pyre: `Campaign.lua`
+* HADES: `RoomManager.lua`
 We can add this keyword to the end of that script in order to load our mods!    
 The only challenge is implementing all our desired changes from outside of the source. (see [Limitations](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification#limitations))
 
@@ -147,7 +150,7 @@ end
 There are limitations to this format which will be hopefully resolved by the future modloader:
 1. It is not possible to delete specific hook calls from the base files or other mod files
 1. It is not possible to add your own code to the middle of an existing function without overwriting it entirely
-1. Changes to the sjson files cannot be incorporated into this format so must be modified with scripts
+1. Changes to the json and sjson files cannot be incorporated into this format so must be modified with scripts post load
 1. How mods interact with eachother is dependent on the order in which they are imported    
 (mods should be able to choose other mods that they wish to be loaded before and mods they require like LOOT)
 
