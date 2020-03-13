@@ -1,5 +1,10 @@
-This format allows mods to be imported rather than as replacements of the base files.
+This format allows mods to be imported rather than as replacements of the base files.    
 It provides a standard by which to better integrate multiple mods together.
+
+The core premise behind this is the fact that SuperGiantGames' lua allows us to use the `Import` keyword.   
+All of their games have a certain lua script which imports and uses a lot of other scripts.    
+We can add this keyword to the end of that script in order to load our mods!    
+The only challenge is implementing all our desired changes from outside of the source. (see [Limitations](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification#limitations))
 
 Mods of this format should ideally assume that they will be placed inside `Mods` folder in `Content/Scripts`    
 Mods could create their own folder in `Mods` for child scripts / plugins but this is not standardised.
