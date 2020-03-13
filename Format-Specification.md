@@ -104,13 +104,28 @@ end
 ```
 (Modifies the argument `amount` before sending it back into the original function)
 
+## Advantages
+
+1. Base lua files do not need to be overwritten aside from the one import statement
+1. ^ Multiple mods can edit the same base file without needing to be merged
+1. Mods are encouraged to be built in a way that makes them more customisable using standard configs.
+1. Feature Control means that compatibility issues can be partially resolved in a modular way.
+1. Updates will not force reinstallation of mods (may only mean that the import statement needs to be added back)
+1. Updates will not force mods to update as often
+1. Mods do not need to include all the things that they did not edit from the base
+
 ## Limitations
 
 There are limitations to this format which will be hopefully resolved by the future modloader:
 1. It is not possible to delete specific hook calls from the base files or other mod files
 1. It is not possible to add your own code to the middle of an existing function without overwriting it entirely
 1. How mods interact with eachother is dependent on the order in which they are imported
-1. Changes to the sjson files cannot be incorporated into this format and must be replicated by injecting code
+1. Changes to the sjson files cannot be incorporated into this format so must be modified with scripts
 
-None of these issues are particularly damning because it is either rare to run into them or the other methods of modding do not work any better. 
-Still it remains a priority to try to work around them as soon as possible.
+These issues are managable because it is either rare to run into them or the other methods of modding do not work any better.
+Still it remains a priority to work around them as soon as possible.
+
+## WIP
+
+* Best practices when implementing data only changes (table key merging & assignment)
+* 
