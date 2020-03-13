@@ -97,12 +97,13 @@ This can get very complicated if you have features that rely on parts from other
 
 If you are converting from the old mod format to this format, chances are you have a bunch of tables you've barely edited and a bunch of functions you've barely changed.    
 These can usually be minimised so their changes still allow base updates and other mods in the aspects from those tables or functions you didn't change.    
+
 However to start off with if you just want to be able to import your mod and don't care about that extra layer of cross compatability:    
 1. Take note of all of the specific changes you made, exactly where they are and what you didn't change
 1. Put every variable, table, and function you changed into the mod file (and not the things you didn't change)
 1. Add the instructions for importing the mod and don't bother with anything else until you're ready to further improve your mod (though you might still want to incorporate config and feature control)
 
-The only change that cannot be converted is deleting base hook calls, but this is something that essentially no mods actually rely on.
+The only script change that cannot be converted is deleting base hook calls, but this is something that essentially no mods actually rely on.
 
 ## Base Functions
 
