@@ -28,7 +28,8 @@ For example:
 ```lua
 --[[
 To install this mod place it inside Content/Scripts/Mods and
-add "Import "Mods/MyModName.lua"" to the end of "RoomManager.lua" Or use the mod loader at LINK
+add "Import "Mods/MyModName.lua"" to the end of "RoomManager.lua"
+Or use the mod loader at LINK to automatically add it to the file.
 ]]
 ```
 
@@ -71,7 +72,7 @@ So might look a bit like:
 local baseBaseFunctionCall = BaseFunctionCall -- local copy of the base function
 function BaseFunctionCall( ... ) -- overwrite the base function (global)
 	preBaseFunctionCall( ... ) -- your code here to be executed BEFORE the original call
-	baseBaseFunctionCall( ... ) -- call the copied base function so its original behaviour is preserved
+	baseBaseFunctionCall( ... ) -- call the copied base function to preserve the call
         postBaseFunctionCall( ... ) -- your code here to be executed AFTER the original call
 end
 ```
