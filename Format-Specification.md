@@ -13,11 +13,7 @@ _OR_
 `IMPORT` indicates that the mod is to be loaded after that file is loaded with the `Import` keyword    
 `USE` indicates that the mod is to be loaded prior to the file with the `Using` keyword    
 
-## Anchors
-
-Will be relevant later for use with future modloader, ignore for now
-
-## Hooks
+## Anchors & Hooks
 
 Will be relevant later for use with future modloader, ignore for now
 
