@@ -28,6 +28,28 @@ add "Import "Mods/MyModName.lua"" to the end of "RoomManager.lua"
 Or use the mod loader at LINK to automatically add it to the file.
 ]]
 ```
+## Global Mod Object
+
+The mod should create a global variable that shares the filename of the mod.
+This will be a table that stores its global functions and data that are not overwrites of base functions and data.
+
+```lua
+modName = {}
+```
+
+It should be initialised as empty and its contents should be added by individual assignment where appropriate in the code.    
+For example:
+```lua
+modName.Data = ...
+```    
+or
+```lua
+function modName.Function( ... )
+	...
+end
+```
+Making these things global allows other mods to edit this mod in the same way that this mod can edit the base files.    
+Putting it all in one table with a restricted name allows mods to use global functions that so happen to have the same name without accidentally overwriting eachother.
 
 ## Local Config
 
