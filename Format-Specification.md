@@ -103,3 +103,10 @@ function HasResource( name, amount )
 end
 ```
 (Modifies the argument `amount` before sending it back into the original function)
+
+## Limitations
+
+1. It is not possible to delete specific hook calls from the base files or other mod files
+1. It is not possible to add your own code to the middle of an existing function without overwriting it entirely
+1. How mods interact with eachother is dependent on the order in which they are imported
+1. Changes to the sjson files cannot be incorporated into this format and must be replicated by injecting code
