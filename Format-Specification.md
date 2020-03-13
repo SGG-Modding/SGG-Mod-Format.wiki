@@ -56,9 +56,9 @@ So might look a bit like:
 ```lua
 local baseBaseFunctionCall = BaseFunctionCall -- local copy of the base function
 function BaseFunctionCall( ... ) -- overwrite the base function (global)
-	PREPROCESS_BaseFunctionCall( ... ) -- your code here to be executed BEFORE the original call
+	preBaseFunctionCall( ... ) -- your code here to be executed BEFORE the original call
 	baseBaseFunctionCall( ... ) -- call the copied base function so its original behaviour is preserved
-        POSTPROCESS_BaseFunctionCall( ... ) -- your code here to be executed AFTER the original call
+        postBaseFunctionCall( ... ) -- your code here to be executed AFTER the original call
 end
 ```
 
