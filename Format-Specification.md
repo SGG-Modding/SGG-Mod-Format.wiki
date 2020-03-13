@@ -1,7 +1,7 @@
 This format allows mods to be imported rather than as replacements of the base files.    
 It provides a standard by which to better integrate multiple mods together.
 
-The core premise behind this is the fact that SuperGiantGames' lua allows us to use the `Import` keyword.   
+The core premise behind this is the fact that SuperGiantGames' lua allows us to use the `Import` keyword like so: `Import "luafilename.lua"`  
 All of their games since `Transistor` have a certain lua or lua parsed script file which imports and uses a lot of other scripts.   
 * Transistor: `AllCampaignScripts.txt`
 * Pyre: `Campaign.lua`
