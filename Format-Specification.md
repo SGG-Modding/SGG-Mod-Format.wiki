@@ -40,10 +40,10 @@ This design pattern should be used if
 Then you can create a bunch of local copies of these base functions and then override the global function.    
 For example:
 ```lua
-local baseShowHealthUI = ShowHealthUI -- making a local copy of the base function ShowHealthUI
-function ShowHealthUI()
+local baseShowHealthUI = ShowHealthUI -- local copy of the base function ShowHealthUI
+function ShowHealthUI() -- overwrite the base function (global)
 	ShowDepthCounter()
-	baseShowHealthUI()
+	baseShowHealthUI() -- call the copied base function so its original behaviour is preserved
 end
 ```
 (Makes it so it always displays the chamber counter during runs in HADES)
