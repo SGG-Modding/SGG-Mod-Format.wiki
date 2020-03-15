@@ -1,7 +1,7 @@
 This format allows mods to be imported rather than as replacements of the base files.    
 It provides a standard by which to better integrate multiple mods together.
 
-The core premise behind this is the fact that SuperGiantGames' lua allows us to use the `Import` keyword like so: `Import "luafilename.lua"`  
+The core premise behind this is the fact that SuperGiantGames' lua allows us to use the `Import` keyword like so: `Import "filepath/luafilename.lua"`  
 All of their games since `Transistor` have a certain lua or lua parsed script file which imports and uses a lot of other scripts.   
 * Transistor: `AllCampaignScripts.txt`
 * Pyre: `Campaign.lua`
@@ -10,21 +10,23 @@ All of their games since `Transistor` have a certain lua or lua parsed script fi
 We can add an import statement to the end of that script in order to load our mods!    
 The only challenge is implementing all our desired changes from outside of the source. (see [Limitations](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification#limitations))
 
-Mods of this format should ideally assume that they will be placed inside `Mods` folder in `Content/Scripts`    
-Mods could create their own folder in `Mods` for child scripts / plugins but this is not standardised.
+Mods should ideally assume that they will be placed inside `Mods` folder in `Content`    
+Mods should create their own folder in `Mods` that includes the folder Scripts and whatever else they may need to integrate with the original game content.     
+
+So a typical mod would be placed in `GAMEDIR/Content/Mods`    
+and the main script file this format pertains to would be placed in `GAMEDIR/Content/Mods/ModName/Scripts`    
+And to import that script file you would add `"Import "../Mods/ModName/Scripts/ModName.lua" to the end of some base script
 
 ## Import Header
 The import header is to tell the future mod loader how to treat this file
 
 The mod should begin with a comment that specifies that it is a mod of this format       
 > -- IMPORT @ DEFAULT    
- 
-_OR_   
-> -- USE @ DEFAULT
 
-`DEFAULT` can be replaced by the filename of a specific base file such as `"RoomManager.lua"`       
-`IMPORT` indicates that the mod is to be loaded after that file is loaded with the `Import` keyword    
-`USE` indicates that the mod is to be loaded prior to the file with the `Using` keyword    
+`DEFAULT` can be replaced by the filename of a specific base file such as `"Scripts/RoomManager.lua"`       
+`IMPORT` indicates that the mod is to be loaded after that file is loaded with the `Import` keyword  
+
+This header is really just there so mod loaders know what type of file this is supposed to be and where it is intended to go or be patched with if otherwise incapable of being imported by that loader  
 
 ## Anchors & Hooks
 
@@ -36,8 +38,8 @@ This section can contain moderate size multiline comments explaining how to inst
 For example:
 ```lua
 --[[
-To install this mod place it inside Content/Scripts/Mods and
-add "Import "Mods/MyModName.lua"" to the end of "RoomManager.lua"
+To install this mod place it inside Content/Mods and
+add "Import "../Mods/MyModName/MyModName.lua"" to the end of "RoomManager.lua"
 Or use the mod loader at LINK to automatically add it to the file.
 ]]
 ```
