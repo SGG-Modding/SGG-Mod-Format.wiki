@@ -10,12 +10,12 @@ All of their games since `Transistor` have a certain lua or lua parsed script fi
 We can add an import statement to the end of that script in order to load our mods!    
 The only challenge is implementing all our desired changes from outside of the source. (see [Limitations](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification#limitations))
 
-Mods should ideally assume that they will be placed inside `Mods` folder in `Scripts`    
+Mods should ideally assume that they will be placed inside `Mods` folder in `Content`    
 Mods should create their own folder in `Mods` that includes the folder `Scripts` and whatever else they may need to integrate with the original game content.     
 
 So a typical mod would be placed in `GAMEDIR/Content/Scripts/Mods`    
-and the main script file this format pertains to would be placed in `GAMEDIR/Content/Scripts/Mods/ModName/Scripts`    
-And to import that script file you would add `"Import "Mods/ModName/Scripts/ModName.lua" to the end of some base script
+and the main script file this format pertains to would be placed in `GAMEDIR/Content/Mods/ModName/Scripts`    
+And to import that script file you would add `"Import "../Mods/ModName/Scripts/ModName.lua" to the end of some base script
 
 ## Import Header
 The import header is to tell the future mod loader how to treat this file
