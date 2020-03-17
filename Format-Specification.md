@@ -38,7 +38,7 @@ This section can contain moderate size multiline comments explaining how to inst
 For example:
 ```lua
 --[[
-To install this mod place it inside Content/Mods and
+To install this mod place the script inside Content/Mods/MyModName/Scripts and
 add "Import "../Mods/MyModName/Scripts/MyModName.lua"" to the end of "RoomManager.lua"
 Or use the mod loader at LINK to automatically add it to the file.
 ]]
