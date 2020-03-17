@@ -15,7 +15,7 @@ Mods should create their own folder in `Mods` that includes the folder `Scripts`
 
 So a typical mod would be placed in `Content/Scripts/Mods`    
 and the main script file this format pertains to would be placed in `Content/Mods/ModName/Scripts`    
-And to import that script file you would add `"Import "../Mods/ModName/Scripts/ModName.lua" to the end of some base script
+And to import that script file you would add `"Import "../Mods/ModName/Scripts/ModName.lua"` to the end of some base script
 
 ## Import Header
 The import header is to tell the future mod loader how to treat this file
