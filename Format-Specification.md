@@ -39,7 +39,7 @@ For example:
 ```lua
 --[[
 To install this mod place it inside Content/Mods and
-add "Import "../Mods/MyModName/MyModName.lua"" to the end of "RoomManager.lua"
+add "Import "../Mods/MyModName/Scripts/MyModName.lua"" to the end of "RoomManager.lua"
 Or use the mod loader at LINK to automatically add it to the file.
 ]]
 ```
@@ -47,6 +47,7 @@ Or use the mod loader at LINK to automatically add it to the file.
 
 The mod should create a global variable that shares the filename of the mod.
 This will be a table that stores its global functions and data that are not overwrites of base functions and data.
+Other mods can check if this global exists to check if this mod is installed and act accordingly.
 
 ```lua
 modName = {}
@@ -64,7 +65,7 @@ function modName.Function( ... )
 end
 ```
 Making these things global allows other mods to edit this mod in the same way that this mod can edit the base files.    
-Putting it all in one table with a restricted name allows mods to use global functions that so happen to have the same name without accidentally overwriting eachother.
+Putting it all in one table with a restricted name allows mods to use global functions that so happen to have the same name without accidentally overwriting eachother while still allowing mods to deliberately overwrite eachother.
 
 ## Local Config
 
