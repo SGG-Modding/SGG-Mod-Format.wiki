@@ -106,11 +106,11 @@ However to start off with if you just want to be able to import your mod and don
 1. Put every variable, table, and function you changed into the mod file (and not the things you didn't change)
 1. Add the instructions for importing the mod and don't bother with anything else until you're ready to further improve your mod (though you might still want to incorporate config and feature control)
 
-The only script change that cannot be converted is deleting base hook calls, but this is something that essentially no mods actually rely on.
+The only script change that cannot be converted is deleting base hook calls. This is something that essentially no mods actually rely on at the moment but could be a serious drawback in the future.
 
 ## Base Functions
 
-Every function from the base game is global meaning you can overwrite them from anywhere in the code.   
+Almost every function from the base game is global meaning you can overwrite them from anywhere in the code.   
 So it is possible to edit functions from the base game without having to edit the files those functions are defined in. 
 
 There is a very particular way to do this which is optimum if:
@@ -174,6 +174,7 @@ There are limitations to this format which will be hopefully resolved by the fut
 1. Changes to the xml, sjson and other asset files cannot be incorporated into this format so must be modified with scripts post load
 1. How mods interact with eachother is dependent on the order in which they are imported    
 (mods should be able to choose other mods that they wish to be loaded before and mods they require like LOOT)
+1. It is very difficult to convert changes to base data tables at the moment. The reason for this is unknown.
 
 These issues are managable because it is relatively easy to work around them or the other methods of modding do not work any better.
 Still it remains a priority to eliminate/mitigate them as soon as possible.
