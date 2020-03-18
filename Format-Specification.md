@@ -176,7 +176,7 @@ There are limitations to this format which will be hopefully resolved by the fut
 (mods should be able to choose other mods that they wish to be loaded before and mods they require like LOOT)
 1. It is very difficult to convert changes to base data tables at the moment. The reason for this is unknown.
 
-These issues are managable because it is relatively easy to work around them or the other methods of modding do not work any better.
+These issues except for the last one are managable because it is relatively easy to work around them or the other methods of modding do not work any better.
 Still it remains a priority to eliminate/mitigate them as soon as possible.
 
 ## WIP
