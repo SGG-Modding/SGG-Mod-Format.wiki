@@ -1,7 +1,17 @@
 ##### Table of Contents  
-[Intro](#)   
-[Import Header](#import-header) 
-   
+[About](#)   
+[Import Header](#import-header)   
+[Anchors & Hooks](#anchors--hooks)
+[Mod Information](#mod-information)   
+[Global Mod Object](#global-mod-object)   
+[Local Mod Config](#local-mod-config)   
+[Feature Control](#feature-control)   
+[Global Overrides](#global-overrides)   
+[Mapping Tables](#mapping-tables)   
+[Wrapping Functions](#wrapping-functions)   
+[Advantages](#advantages)   
+[Limitations](#limitations)   
+
 ---
 ####
 This format allows mods to be imported rather than as replacements of the base files.    
@@ -73,7 +83,7 @@ end
 Making these things global allows other mods to edit this mod in the same way that this mod can edit the base files.    
 Putting it all in one table with a restricted name allows mods to use global functions that so happen to have the same name without accidentally overwriting eachother while still allowing mods to deliberately overwrite eachother.
 
-## Local Config
+## Local Mod Config
 
 ```lua
 local config = {
@@ -102,7 +112,7 @@ end
 ```
 This can get very complicated if you have features that rely on parts from other features so may require creativity in laying out your features.    
 
-## Greedy Globals
+## Global Overrides
 
 If you are converting from the old mod format to this format, chances are you have a bunch of tables you've barely edited and a bunch of functions you've barely changed.    
 These can usually be minimised so their changes still allow base updates and other mods in the aspects from those tables or functions you didn't change.    
@@ -114,7 +124,11 @@ However to start off with if you just want to be able to import your mod and don
 
 The only script change that cannot be converted is deleting base hook calls. This is something that essentially no mods actually rely on at the moment but could be a serious drawback in the future.
 
-## Base Functions
+## Mapping Tables
+
+This section relies on ModUtil which is being worked on at the moment, ignore this for now.
+
+## Wrapping Functions
 
 Almost every function from the base game is global meaning you can overwrite them from anywhere in the code.   
 So it is possible to edit functions from the base game without having to edit the files those functions are defined in. 
