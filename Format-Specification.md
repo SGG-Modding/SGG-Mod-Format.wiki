@@ -1,6 +1,7 @@
 ##### Table of Contents  
 [Intro](#)   
-[Import Header](#import-header)    
+[Import Header](#import-header) 
+   
 ---
 ####
 This format allows mods to be imported rather than as replacements of the base files.    
