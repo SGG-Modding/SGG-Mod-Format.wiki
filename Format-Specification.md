@@ -1,5 +1,5 @@
 ##### Table of Contents  
-[About](#)   
+[About](#importing)   
 [Import Header](#import-header)   
 [Anchors & Hooks](#anchors--hooks)
 [Mod Information](#mod-information)   
@@ -13,7 +13,7 @@
 [Limitations](#limitations)   
 
 ---
-####
+## Importing
 This format allows mods to be imported rather than as replacements of the base files.    
 It provides a standard by which to better integrate multiple mods together.
 
