@@ -1,7 +1,7 @@
 ##### Table of Contents  
 [Importing](#importing)   
 [Import Header](#import-header)   
-[Anchors & Hooks](#anchors--hooks)
+[Anchors & Hooks](#anchors--hooks)    
 [Mod Information](#mod-information)   
 [Global Mod Object](#global-mod-object)   
 [Local Mod Config](#local-mod-config)   
