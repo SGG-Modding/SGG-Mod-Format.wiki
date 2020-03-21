@@ -1,16 +1,41 @@
-##### Table of Contents  
-[Importing](#importing)   
-[Import Header](#import-header)   
-[Anchors & Hooks](#anchors--hooks)    
-[Mod Information](#mod-information)   
-[Global Mod Object](#global-mod-object)   
-[Local Mod Config](#local-mod-config)   
-[Feature Control](#feature-control)   
-[Global Overrides](#global-overrides)   
-[Mapping Tables](#mapping-tables)   
-[Wrapping Functions](#wrapping-functions)   
-[Advantages](#advantages)   
-[Limitations](#limitations)   
+<table>
+	<tr>
+		<td><a href = "#importing">Importing</a></td>
+	</tr>   
+	<tr>
+		<td><a href = "#import-header">Import Header</a></td>
+	</tr>   
+	<tr>
+		<td><a href = "#anchors--hooks">Anchors & Hooks</a></td>
+	</tr>    
+	<tr>
+		<td><a href = "#mod-information">Mod Information</a></td>
+	</tr>   
+	<tr>
+		<td><a href = "#global-mod-object">Global Mod Object</a></td>
+	</tr>   
+	<tr>
+		<td><a href = "#local-mod-config">Local Mod Config</a></td>
+	</tr>   
+	<tr>
+		<td><a href = "#feature-control">Feature Control</a></td>
+	</tr>   
+	<tr>
+		<td><a href = "#global-overrides">Global Overrides</a></td>
+	</tr>   
+	<tr>
+		<td><a href = "#mapping-tables">Mapping Tables</a></td>
+	</tr>   
+	<tr>
+		<td><a href = "#wrapping-functions">Wrapping Functions</a></td>
+	</tr>   
+	<tr>
+		<td><a href = "#advantages">Advantages</a></td>
+	</tr>   
+	<tr>
+		<td><a href = "#limitations">Limitations</a></td>
+	</tr>   
+</table>
 
 ---
 ## Importing
