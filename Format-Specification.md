@@ -23,7 +23,7 @@ The import header is to tell the future mod loader how to treat this file
 The mod should begin with a comment that specifies that it is a mod of this format       
 > -- IMPORT @ DEFAULT    
 
-`DEFAULT` can be replaced by the filename of a specific base file such as `"Scripts/RoomManager.lua"`       
+`DEFAULT` can be replaced by the filename of a specific base file such as `"RoomManager.lua"`       
 `IMPORT` indicates that the mod is to be loaded after that file is loaded with the `Import` keyword  
 
 This header is really just there so the mod loader `importmods.py` knows what type of file this is supposed to be and where it is intended to go or be patched with if otherwise incapable of being imported by that loader  
