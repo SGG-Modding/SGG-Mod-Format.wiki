@@ -1,3 +1,10 @@
+##### Table of Contents  
+[Intro](####)   
+[Import Header](##import-header)    
+    
+
+---
+####
 This format allows mods to be imported rather than as replacements of the base files.    
 It provides a standard by which to better integrate multiple mods together.
 
