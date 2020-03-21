@@ -178,9 +178,3 @@ There are limitations to this format which will be hopefully resolved by the fut
 
 These issues except for the last one are managable because it is relatively easy to work around them or the other methods of modding do not work any better.
 Still it remains a priority to eliminate/mitigate them as soon as possible.
-
-## WIP
-
-* Best practices when implementing data only changes (table key merging & assignment)
-* Hook tutorial/explanation/examples
-* The Modloader itself and its Anchor/Hook insertion format
