@@ -1,5 +1,5 @@
 ##### Table of Contents  
-[About](#importing)   
+[Importing](#importing)   
 [Import Header](#import-header)   
 [Anchors & Hooks](#anchors--hooks)
 [Mod Information](#mod-information)   
