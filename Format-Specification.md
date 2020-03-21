@@ -48,12 +48,16 @@ This header is really just there so the mod loader `importmods.py` knows what ty
 
 Will be relevant later for use with future modloader, ignore for now
 
-## Instructions
+## Mod Information
 
-This section can contain moderate size multiline comments explaining how to install, configure, and utilise the mod (perhaps linking to resources)   
+After all of the headers are out of the way we now have some room to put comments that won't be parsed by a loader.
+
+This section can contain moderate size **multiline** comments explaining how to install, configure, and utilise the mod (perhaps linking to resources) as well as author and acknowledgement information shown in whatever way you want
+
 For example:
 ```lua
 --[[
+Example Mod by Author (with help from Someone)
 To install this mod place the script inside Content/Mods/MyModName/Scripts and
 add "Import "../Mods/MyModName/Scripts/MyModName.lua"" to the end of "RoomManager.lua"
 Or use the mod loader at LINK to automatically add it to the file.
@@ -69,7 +73,9 @@ Other mods can check if this global exists to check if this mod is installed and
 modName = {}
 ```
 
-It should be initialised as empty and its contents should be added by individual assignment where appropriate in the code.    
+It should be initialised as empty at the top of the file right after any comments.
+Its contents should be added by assignment after the local config, where appropriate in the code.    
+   
 For example:
 ```lua
 modName.Data = ...
@@ -92,7 +98,7 @@ local config = {
 ```
 A table that contains all of the mod's config options easily editable by users.    
 
-Create global accessor functions if you want other mods to be able to change these.
+Create global accessor functions if you want other mods to be able to change these.   
 Or if you want you can do this to let all mods access your local config:
 ```lua 
 modName.config = config
@@ -112,6 +118,8 @@ end
 ```
 This can get very complicated if you have features that rely on parts from other features so may require creativity in laying out your features.    
 
+Other mods changing these config settings remotely (using the global mod object or accessors) cannot be used for feature control as the globals will already have been overwritten by the time that mod is loaded.
+
 ## Global Overrides
 
 If you are converting from the old mod format to this format, chances are you have a bunch of tables you've barely edited and a bunch of functions you've barely changed.    
@@ -122,7 +130,7 @@ However to start off with if you just want to be able to import your mod and don
 1. Put every variable, table, and function you changed into the mod file (and not the things you didn't change)
 1. Add the instructions for importing the mod and don't bother with anything else until you're ready to further improve your mod (though you might still want to incorporate config and feature control)
 
-The only script change that cannot be converted is deleting base hook calls. This is something that essentially no mods actually rely on at the moment but could be a serious drawback in the future.
+The only script change that cannot be converted is _deleting_ base hook calls. This is something that some mods rely on but not many will. This is hopefully something we can change soon.
 
 ## Mapping Tables
 
@@ -174,6 +182,18 @@ function HasResource( name, amount )
 end
 ```
 (Modifies the argument `amount` before sending it back into the original function)
+
+One drawback of wrapping your functions means that another mod can't edit your changes without also overriding the original function.    
+If you want a mod to be able to modify your changes safely then add the base function and the wrapped function to the global mod object:    
+```lua
+modName.BaseFunctions = {}
+modName.WrappedFunctions = {}
+...
+modName.BaseFunctions.BaseFunctionCall=baseBaseFunctionCall
+... -- wrap/override BaseFunctionCall
+modName.WrappedFunctions.BaseFunctionCall=BaseFunctionCall
+function BaseFunctionCall( ... ) modName.WrappedFunctions.BaseFunctionCall( ... ) end
+```
 
 ## Advantages
 
