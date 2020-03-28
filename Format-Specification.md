@@ -163,10 +163,7 @@ The only script change that cannot be converted is _deleting_ base hook calls. T
 
 ## Mapping Tables
 
-Almost every table from the base game is global meaning you can overwrite them anywhere in the code.    
-So it is possible to edit tables from the base game without having to edit the files those tables are defined in.    
-
-However, many times we only want to edit small parts nested into tables in various places, without overwriting the whole thing.    
+Many times we only want to edit small parts nested into tables in various places, without overwriting the whole thing.    
 ModUtil provides functions we can use to safely edit these tables only changing what we want to change and leaving the restr intact to be as compatible and concise as possible.    
 
 For changing (not deleting) values, we use `ModUtil.MapSetTable(InTable, SetTable)`.    
