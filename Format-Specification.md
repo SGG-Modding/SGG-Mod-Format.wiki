@@ -96,6 +96,7 @@ Other mods can check if this global exists to check if this mod is installed and
 
 ```lua
 modName = {}
+SaveIgnores["modName"] = true
 ```
 
 It should be initialised as empty at the top of the file right after any comments.
