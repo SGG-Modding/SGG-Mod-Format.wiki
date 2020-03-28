@@ -164,7 +164,8 @@ The only script change that cannot be converted is _deleting_ base hook calls. T
 ## Mapping Tables
 
 Many times we only want to edit small parts nested into tables in various places, without overwriting the whole thing.    
-ModUtil provides functions we can use to safely edit these tables only changing what we want to change and leaving the restr intact to be as compatible and concise as possible.    
+ModUtil provides functions we can use to safely edit these tables only changing what we want to change and leaving the rest intact to be as compatible and concise as possible.       
+(The benefits of this method are more tangible the more edits you want to do at once)
 
 For changing (not deleting) values, we use `ModUtil.MapSetTable(InTable, SetTable)`.    
 For every key in the SetTable, the corresponding key in InTable will have the value set to the value in SetTable.    
