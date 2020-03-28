@@ -69,6 +69,12 @@ The mod should begin with a comment that specifies that it is a mod of this form
 
 This header is really just there so the mod loader `importmods.py` knows what type of file this is supposed to be and where it is intended to go or be patched with if otherwise incapable of being imported by that loader  
 
+Optionally mods can place under this header a comment
+> -- PRIORITY N    
+
+Where `N` is some integer. By default mods have priority 100.    
+Lower priorities get loaded first among the same import file.
+
 ## Anchors & Hooks
 
 Will be relevant later for use with future modloader, ignore for now
