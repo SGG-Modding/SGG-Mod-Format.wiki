@@ -99,6 +99,7 @@ modName = {}
 SaveIgnores["modName"] = true
 ```
 
+It should be part of SaveIgnores so that functions defined in it don't get deleted when the game saves.
 It should be initialised as empty at the top of the file right after any comments.
 Its contents should be added by assignment after the local config, where appropriate in the code.    
    
