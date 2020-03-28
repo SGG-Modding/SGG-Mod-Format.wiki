@@ -1,3 +1,1 @@
-https://github.com/MagicGonads/sgg-mod-format/blob/master/Any/ModUtil.lua
-
-to be written
+Mod Utility is used by the format for [mapping tables](https://github.com/MagicGonads/sgg-mod-format/wiki/Format-Specification#mapping-tables)
