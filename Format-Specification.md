@@ -163,7 +163,74 @@ The only script change that cannot be converted is _deleting_ base hook calls. T
 
 ## Mapping Tables
 
-This section relies on ModUtil which is being worked on at the moment, ignore this for now.
+Almost every table from the base game is global meaning you can overwrite them anywhere in the code.    
+So it is possible to edit tables from the base game without having to edit the files those tables are defined in.    
+
+However, many times we only want to edit small parts nested into tables in various places, without overwriting the whole thing.    
+ModUtil provides functions we can use to safely edit these tables only changing what we want to change and leaving the restr intact to be as compatible and concise as possible.    
+
+For changing (not deleting) values, we use `ModUtil.MapSetTable(InTable, SetTable)`.    
+For every key in the SetTable, the corresponding key in InTable will have the value set to the value in SetTable.    
+You cannot set values that are originally tables to different tables this way, for that you will need to use MapNilTable first (see below).
+
+It would look something like this:
+```lua
+ModUtil.MapSetTable( BaseTable, {
+    BaseTableKey1 = SetTableValue1
+    BaseTableKey2 = {
+        BaseTableValue2Key1 = SetTableValue2Value1,
+        ...
+    }
+    ...
+})
+```
+
+For example:
+```lua
+ModUtil.MapSetTable( HeroData, {
+    DefaultHero = {
+        MaxHealthMultiplier = 2,
+        MaxHealth = 150,
+        DashManeuverTimeThreshold = 0.1,
+        InvulnerableFrameDuration = 100.3,
+    }
+})
+```
+(Changes multiple default hero stats without needing to copy the rest of the table out from the original file)
+
+If we wish to delete values (set them to nil), then we must use `ModUtil.MapNilTable(InTable, NilTable)`.    
+Because keys in tables that have the value nil do not get looped over and so won't be mapped to InTable.
+Instead we give some true values to the key we want to set to nil in a NilTable.
+
+It would look something like this:   
+```lua
+ModUtil.MapNilTable( BaseTable, {
+    BaseTableKey1 = true
+    BaseTableKey2 = {
+        BaseTableValue2Key1 = true,
+        ...
+    }
+    ...
+})
+```
+
+Every key that has a true value (not nil or false) in the NilTable provided will be set to nil in the InTable.    
+You should use MapNilTable before MapSetTable if you want to completely overwrite nested tables with your own tables.    
+
+For example:
+```lua
+ModUtil.MapNilTable( HeroData, {
+    DefaultHero = {
+        HardModeForcedMetaUpgrades = true,
+    }
+})
+ModUtil.MapSetTable( HeroData, {
+    DefaultHero = {
+        HardModeForcedMetaUpgrades = {},
+    }
+})
+```
+(Removes all forced pact of punishment clauses)
 
 ## Wrapping Functions
 
