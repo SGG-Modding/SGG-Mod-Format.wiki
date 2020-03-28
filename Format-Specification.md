@@ -145,7 +145,8 @@ end
 ```
 This can get very complicated if you have features that rely on parts from other features so may require creativity in laying out your features.    
 
-Other mods changing these config settings remotely (using the global mod object or accessors) cannot be used for feature control as the globals will already have been overwritten by the time that mod is loaded.
+Other mods changing these config settings remotely (using the global mod object or accessors) cannot be used for feature control as the globals will already have been overwritten by the time that mod is loaded.    
+So you may want to put your function definitions and feature control inside an `OnAnyLoad{ function() end }` with some way of ignoring duplicates.
 
 ## Global Overrides
 
