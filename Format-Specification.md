@@ -134,7 +134,7 @@ modName.config = config
 ## Feature Control
 
 You can use config options to enable/disable features in your mod.   
-Useful if a feature relies on overwriting globals as disabling that feature could solve compatability issues   
+Useful if a feature relies on overwriting globals or adding functions to events as disabling that feature could solve compatability issues   
 (should the user decide they do not want this feature or if avoiding the issue is preferable).  
  
 You could do something like:   
