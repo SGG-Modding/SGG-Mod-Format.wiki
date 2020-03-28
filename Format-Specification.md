@@ -332,9 +332,9 @@ function BaseFunctionCall( ... ) modName.WrappedFunctions.BaseFunctionCall( ... 
 
 ## Limitations
 
-There are limitations to this format which will be hopefully resolved by the future modloader:
+There are limitations to this format:
 1. It is not possible to delete specific hook calls from the base files or other mod files
 1. It is not possible to add your own code to the middle of an existing function without overwriting it entirely
 1. Changes to the xml, sjson and other asset files cannot be incorporated into this format so must be modified with scripts post load
 
-It remains a priority to eliminate/mitigate them as soon as possible, however it will probably require intervention by the devs or patching the game executables.
+It remains a priority to eliminate/mitigate them as soon as possible, however they will probably require intervention by the devs or patching the game executables (1 and 3 especially).
