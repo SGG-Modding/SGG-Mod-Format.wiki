@@ -308,7 +308,6 @@ There are limitations to this format which will be hopefully resolved by the fut
 1. Changes to the xml, sjson and other asset files cannot be incorporated into this format so must be modified with scripts post load
 1. How mods interact with eachother is dependent on the order in which they are imported    
 (mods should be able to choose other mods that they wish to be loaded before and mods they require like LOOT)
-1. It is very difficult to convert changes to base data tables at the moment. The reason for this is unknown.
 
 These issues except for the last one are managable because it is relatively easy to work around them or the other methods of modding do not work any better.
 Still it remains a priority to eliminate/mitigate them as soon as possible.
