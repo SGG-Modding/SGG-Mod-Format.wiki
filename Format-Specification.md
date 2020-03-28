@@ -168,8 +168,8 @@ Many times we only want to edit small parts nested into tables in various places
 (The benefits of this method are more tangible the more edits you want to do at once)
 
 For changing (not deleting) values, we use `ModUtil.MapSetTable(InTable, SetTable)`.    
-For every key in the SetTable, the corresponding key in InTable will have the value set to the value in SetTable.    
-You cannot set values that are originally tables to different tables this way, for that you will need to use MapNilTable first (see below).
+For every key in the SetTable, the corresponding key in InTable will have the value set to the value in SetTable.     
+(If you want to ovewrite a value that was originally a table with another table you need to first set it to nil using MapNilTable shown later)
 
 It would look something like this:
 ```lua
