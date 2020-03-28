@@ -7,7 +7,7 @@
 ### Systems
 
 ### Library
-- [Mod Utility](https://github.com/MagicGonads/sgg-mod-format/blob/master/Any/ModUtil.lua)
+- [Mod Utility](https://www.nexusmods.com/hades/mods/27)
 
 # Hades
 
