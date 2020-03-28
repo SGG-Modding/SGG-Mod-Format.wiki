@@ -20,7 +20,6 @@
 - [Codex Mod](https://www.nexusmods.com/hades/mods/15)
 
 ### Library
-- [Mod Utility](https://github.com/MagicGonads/sgg-mod-format/blob/master/Hades/ModUtil.lua)
 
 # Pyre
 
