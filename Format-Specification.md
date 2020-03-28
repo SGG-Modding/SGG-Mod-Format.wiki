@@ -159,6 +159,16 @@ However to start off with if you just want to be able to import your mod and don
 1. Put every variable, table, and function you changed into the mod file (and not the things you didn't change)
 1. Add the instructions for importing the mod and don't bother with anything else until you're ready to further improve your mod (though you might still want to incorporate config and feature control)
 
+Sometimes the data table you're trying to edit isn't loaded when your mod is loaded so you need to wait for the game to load.    
+In that case, you have to wrap your edit in a function and put it in the load hook:
+```lua
+local function doMakeEdit()
+    ... -- all the necessary global table overwrites here
+    function doMakeEdit() end -- turn the function into a dud so it doesn't load excess later
+end
+OnAnyLoad{ doMakeEdit }
+```
+
 The only script change that cannot be converted is _deleting_ base hook calls. This is something that some mods rely on but not many will. This is hopefully something we can change soon.
 
 ## Mapping Tables
@@ -229,6 +239,20 @@ ModUtil.MapSetTable( HeroData, {
 })
 ```
 (Removes all forced pact of punishment clauses. A small example but hopefully one can see how it can be used on larger sets of tables)
+
+If the table you are mapping isn't loaded by the time your mod is loaded, you can queue your edits to be loaded when the game has loaded everything (as shown in Greedy Globals).    
+
+For Example:
+```lua
+local function doSetSkellyHealth()
+    ModUtil.MapSetTable( UnitSetData.Enemies.TrainingMelee, {
+            MaxHealth = 10000,
+    })
+    doSetSkellyHealth = function() end
+end
+OnAnyLoad{ doSetSkellyHealth }
+```
+(Sets Skelly's health to 10000 when the game first loads)
 
 ## Wrapping Functions
 
