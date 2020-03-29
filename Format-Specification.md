@@ -320,10 +320,9 @@ If you want a mod to be able to modify your changes safely then add the base fun
 modName.BaseFunctions = {}
 modName.WrappedFunctions = {}
 ...
+... -- wrap BaseFunctionCall
 modName.BaseFunctions.BaseFunctionCall=baseBaseFunctionCall
-... -- wrap/override BaseFunctionCall
 modName.WrappedFunctions.BaseFunctionCall=BaseFunctionCall
-function BaseFunctionCall( ... ) modName.WrappedFunctions.BaseFunctionCall( ... ) end
 ```
 
 ## Advantages
