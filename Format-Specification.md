@@ -160,10 +160,11 @@ So you may want to put your function definitions and feature control inside an `
 If you are converting from the old mod format to this format, chances are you have a bunch of tables you've barely edited and a bunch of functions you've barely changed.    
 These can usually be minimised so their changes still allow base updates and other mods in the aspects from those tables or functions you didn't change.    
 
-However to start off with if you just want to be able to import your mod and don't care about that extra layer of cross compatability:    
+However to start off with if you just want to be able to import your mod and don't care about extra layers of compatibility:    
 1. Take note of all of the specific changes you made, exactly where they are and what you didn't change
 1. Put every variable, table, and function you changed into the mod file (and not the things you didn't change)
-1. Add the instructions for importing the mod and don't bother with anything else until you're ready to further improve your mod (though you might still want to incorporate config and feature control)
+1. Make adjustments where needed so your changes load in the proper places (see below)
+1. Consider storing references to everything you change somewhere other mods can access in case they need the old functionality.
 
 Sometimes the data table you're trying to edit isn't loaded when your mod is loaded so you need to wait for the game to load.    
 In that case, you have to wrap your edit in a function and put it in the load hook:
@@ -175,7 +176,13 @@ end
 OnAnyLoad{ doMakeEdit }
 ```
 
-The only script change that cannot be converted is _deleting_ base hook calls. This is something that some mods rely on but not many will. This is hopefully something we can change soon.
+If you are overwriting functions, you should let mods access the old function if they need to
+```lua
+modName.BaseFunctions = {}
+...
+modName.BaseFunctions.BaseFunctionCall=BaseFunctionCall
+... -- override BaseFunctionCall
+```
 
 ## Mapping Tables
 
