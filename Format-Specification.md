@@ -59,7 +59,8 @@ and the main script file this format pertains to would be placed in `Content/Mod
 And to import that script file you would add `"Import "../Mods/ModName/Scripts/ModName.lua"` to the end of some base script
 
 ## Import Header
-The import header is to tell the future mod loader how to treat this file
+The import header is to tell the mod importer how to treat this file.
+The mod importer will automatically import mods so users don't have to manually go through the steps of adding import lines.
 
 The mod should begin with a comment that specifies that it is a mod of this format       
 > -- IMPORT @ DEFAULT    
