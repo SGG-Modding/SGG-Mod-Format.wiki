@@ -1,3 +1,6 @@
+List of mods created in the format, able to be imported.
+Use them as reference for converting your mods and creating new mods.
+
 # Any (Hades, Pyre, Transistor)
 
 - [Mod Utility](https://www.nexusmods.com/hades/mods/27)
