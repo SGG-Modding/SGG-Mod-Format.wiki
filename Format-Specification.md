@@ -62,7 +62,7 @@ And to import that script file you would add `"Import "../Mods/ModName/Scripts/M
 The import header is to tell the mod importer how to treat this file.
 The mod importer will automatically import mods so users don't have to manually go through the steps of adding import lines.
 
-The mod should begin with a comment that specifies that it is a mod of this format       
+Mods of this format MUST begin with 
 > -- IMPORT @ DEFAULT    
 
 `DEFAULT` can be replaced by the filename of a specific base file such as `"RoomManager.lua"`       
