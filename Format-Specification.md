@@ -73,7 +73,22 @@ Optionally mods can place under this header a comment
 > -- PRIORITY N    
 
 Where `N` is some integer (or float/decimal). By default mods have priority 100.    
-Lower priorities get loaded first among the same import file.
+Lower priorities get loaded first among the same import file. (And loaded alphabetically if they have the same priority)
+
+The Mod Importer should output something like this:   
+```
+Adding import statements for Hades mods...
+
+RoomManager.lua
+ #1     ../Mods/ModUtil/Scripts/ModUtil.lua
+ #2     ../Mods/TESTING/Scripts/LoadTest.lua
+ #3     ../Mods/CodexMenu_PonyWarrior/Scripts/CodexMenu.lua
+ #4     ../Mods/modMagicEdits/Scripts/modMagicEdits.lua
+
+1 files import a total of 4 mods.
+Press any key to end program...
+```
+In this example ModUtil and LoadTest have lower priorities than 100 while CodexMenu and modMagicEdits have default priority.
 
 ## Anchors & Hooks
 
