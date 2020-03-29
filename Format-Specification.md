@@ -67,7 +67,7 @@ The mod should begin with a comment that specifies that it is a mod of this form
 `DEFAULT` can be replaced by the filename of a specific base file such as `"RoomManager.lua"`       
 `IMPORT` indicates that the mod is to be loaded after that file is loaded with the `Import` keyword  
 
-This header is really just there so the mod loader `importmods.py` knows what type of file this is supposed to be and where it is intended to go or be patched with if otherwise incapable of being imported by that loader  
+This header is really just there so the mod importer [`importmods.py`](https://github.com/MagicGonads/sgg-mod-format/blob/master/importmods.py) knows what type of file this is supposed to be and where it is intended to go or be patched with if otherwise incapable of being imported by that loader  
 
 Optionally mods can place under this header a comment
 > -- PRIORITY N    
@@ -75,7 +75,7 @@ Optionally mods can place under this header a comment
 Where `N` is some integer (or float/decimal). By default mods have priority 100.    
 Lower priorities get loaded first among the same import file. (And loaded alphabetically if they have the same priority)
 
-The Mod Importer should output something like this:   
+The mod importer should output something like this:   
 ```
 Adding import statements for Hades mods...
 
