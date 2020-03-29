@@ -267,6 +267,15 @@ OnAnyLoad{ doSetSkellyHealth }
 ```
 (Sets Skelly's health to 10000 when the game first loads)
 
+Mod Utility provides a standard shorthand for this with `ModUtil.LoadOnce( triggerFunction )`
+```lua
+ModUtil.LoadOnce( function()
+    ModUtil.MapSetTable( UnitSetData.Enemies.TrainingMelee, {
+            MaxHealth = 10000,
+    })
+end)
+```
+
 ## Wrapping Functions
 
 Almost every function from the base game is global meaning you can overwrite them from anywhere in the code.   
