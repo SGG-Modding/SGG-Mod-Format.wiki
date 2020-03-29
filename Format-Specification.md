@@ -333,8 +333,12 @@ function BaseFunctionCall( ... ) modName.WrappedFunctions.BaseFunctionCall( ... 
 ## Limitations
 
 There are limitations to this format:
-1. It is not possible to delete specific hook calls from the base files or other mod files
-1. It is not possible to add your own code to the middle of an existing function without overwriting it entirely
-1. Changes to the xml, sjson and other asset files cannot be incorporated into this format so must be modified with scripts post load
+1. It is not possible to delete specific hook calls from the base files or other mod files   
+  (or overwrite/replace/modify specific hook calls)
+1. Changes to the xml, sjson and other asset files cannot be incorporated into this format directly    
+  (so a way to implement the intent of these changes through scripts is required)
+1. It is not possible to add your own code to the middle of an existing function without overwriting it entirely   
+  (use feature control and store the old reference to better manage this)
+
 
 It remains a priority to eliminate/mitigate them as soon as possible, however they will probably require intervention by the devs or patching the game executables (1 and 3 especially).
