@@ -72,7 +72,7 @@ This header is really just there so the mod loader `importmods.py` knows what ty
 Optionally mods can place under this header a comment
 > -- PRIORITY N    
 
-Where `N` is some integer. By default mods have priority 100.    
+Where `N` is some integer (or float/decimal). By default mods have priority 100.    
 Lower priorities get loaded first among the same import file.
 
 ## Anchors & Hooks
