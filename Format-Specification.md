@@ -253,7 +253,7 @@ ModUtil.MapSetTable( HeroData, {
 ```
 (Removes all forced pact of punishment clauses. A small example but hopefully one can see how it can be used on larger sets of tables)
 
-If the table you are mapping isn't loaded by the time your mod is loaded, you can queue your edits to be loaded when the game has loaded everything (as shown in Greedy Globals).    
+If the table you are mapping isn't loaded by the time your mod is loaded, you can queue your edits to be loaded when the game has loaded everything (as shown in Global Overrides).    
 
 For Example:
 ```lua
