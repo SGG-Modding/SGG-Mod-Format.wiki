@@ -258,8 +258,10 @@ If the table you are mapping isn't loaded by the time your mod is loaded, you ca
 For Example:
 ```lua
 local function doSetSkellyHealth()
-    ModUtil.MapSetTable( UnitSetData.Enemies.TrainingMelee, {
+    ModUtil.MapSetTable( UnitSetData.Enemies, {
+        TrainingMelee = {
             MaxHealth = 10000,
+        },
     })
     doSetSkellyHealth = function() end
 end
@@ -270,8 +272,10 @@ OnAnyLoad{ doSetSkellyHealth }
 Mod Utility provides a standard shorthand for this with `ModUtil.LoadOnce( triggerFunction )`
 ```lua
 ModUtil.LoadOnce( function()
-    ModUtil.MapSetTable( UnitSetData.Enemies.TrainingMelee, {
+    ModUtil.MapSetTable( UnitSetData.Enemies, {
+        TrainingMelee = {
             MaxHealth = 10000,
+        },
     })
 end)
 ```
