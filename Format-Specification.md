@@ -186,7 +186,7 @@ modName.BaseFunctions.BaseFunctionCall=BaseFunctionCall
 
 ## Mapping Tables
 
-Many times we only want to edit small parts nested into tables in various places, without overwriting the whole thing.    
+Many times we only want to edit parts of data nested into tables in various places, without overwriting the whole thing.    
 [ModUtil](https://github.com/MagicGonads/sgg-mod-format/blob/master/Any/ModUtil.lua) provides functions we can use to safely edit these tables only changing what we want to change and leaving the rest intact to be as compatible and concise as possible.       
 (The benefits of this method are more tangible the more edits you want to do at once)
 
