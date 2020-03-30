@@ -13,7 +13,7 @@ It defines the functions:
     	Takes a table and optionally an array of sequential indexes and marks the table at the end of the chain for collapsing by ModUtil    
 `ModUtil.CollapseMarked()`    
     	Collapses all the tables marked by ModUtil and clears the list of tables marked for collapse    
-    ﻿﻿	ModUtil automatically collapses marked tables on every load    	
+    ﻿﻿	ModUtil automatically collapses marked tables on every load    
 `ModUtil.SafeGet( Table, IndexArray )`    
 ﻿﻿    	Takes a table and optionally an array of sequential indexes and gets the value at the end of the chain or nil if an index doesn't exist    
 `ModUtil.SafeSet( Table, IndexArray, Value )`    
