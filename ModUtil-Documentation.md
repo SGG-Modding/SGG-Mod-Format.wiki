@@ -1,4 +1,4 @@
-Mod Utility is maintained [here](https://github.com/MagicGonads/sgg-mod-format/blob/master/Any/ModUtil.lua) and mirrored at the [hades nexus](https://www.nexusmods.com/hades/mods/edit/?id=27)
+Mod Utility is maintained [here](https://github.com/MagicGonads/sgg-mod-format/blob/master/Any/ModUtil.lua) and mirrored at the [hades nexus](https://www.nexusmods.com/hades/mods/27)
 
 Mod Utility is used by the format for [mapping tables](https://github.com/MagicGonads/sgg-mod-format/wiki/Format-Specification#mapping-tables) among other things.
 
