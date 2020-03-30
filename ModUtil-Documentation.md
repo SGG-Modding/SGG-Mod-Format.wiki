@@ -2,6 +2,10 @@ Mod Utility is maintained [here](https://github.com/MagicGonads/sgg-mod-format/b
 
 Mod Utility is used by the format for [mapping tables](https://github.com/MagicGonads/sgg-mod-format/wiki/Format-Specification#mapping-tables) among other things.
 
+Mods can control the truth value of `ModUtil.AutoCollapse` to allow ModUtil to automatically check for tables that need to be collapsed when changed by ModUtil functions.
+By default it is `true`, but mods may want to set it to `false` temporarily to save the processing required to check.
+If so mods should be manually marking the appropriate tables using `ModUtil.MarkForCollapse`
+
 It defines the functions:    
 <table>
 	<tr>
