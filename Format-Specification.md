@@ -391,7 +391,8 @@ end
 The general form of outFunc is   
 ```lua
 function( args, out ) 
-	- out is the return value of base, or if base was skipped, the return value of preFunc
+	- out is the return value of base
+	- or if base was skipped, the return value of preFunc
 	... - do stuff with args and out
 	return out
 end
