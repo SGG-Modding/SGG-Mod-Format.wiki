@@ -375,29 +375,15 @@ modName.WrappedFunctions.BaseFunctionCall=BaseFunctionCall
 ```
 
 If you are using ModUtil:   
-All of the above can be automated by using `ModUtil.WrapBaseFunction( baseFuncName, preFunc, postFunc, modObject )`.   
-But you have to construct preFunc and postFunc in a particular way:   
-The general form of preFunc is   
+All of the above can be automated by using `ModUtil.WrapBaseFunction( baseFuncName, wrapFunc, modObject )`.   
+The general form of wrapFunc is
 ```lua
-function( args, continues )
-	local out = ...
-	... - do stuff with args and out
-	continues.base = true or false - if the base function will run
-	continues.post = true or false - if the post function will run
-	... - do stuff with args and out
-	return out - only relevant if continues.base is false
-end 
-```
-The general form of outFunc is   
-```lua
-function( args, out ) 
-	- out is the return value of base
-	- or if base was skipped, the return value of preFunc
-	... - do stuff with args and out
-	return out
+function( baseFunc, ... )
+	-- can return at any point
+	... -- do stuff with baseFunc and the variables from the baseFunc
+        -- should call baseFunc and capture its return at least once somewhere
 end
 ```
-
 ## Advantages
 
 1. Base lua files do not need to be overwritten aside from the one import statement
