@@ -38,13 +38,13 @@ It defines the functions:
 		<td>ModUtil.CollapseMarked()</td>
 		<td>    
 			  Collapses all the tables marked by ModUtil and clears the list of tables marked for collapse    
-		﻿﻿	  ModUtil automatically collapses marked tables on every load    
+			  ModUtil automatically collapses marked tables on every load    
 		</td>
 	</tr>
 	<tr>
 		<td>ModUtil.SafeGet( Table, IndexArray )</td>
 		<td>    
-	﻿﻿    	  Takes a table and optionally an array of sequential indexes and gets the value at the end of the chain or nil if an index doesn't exist    
+			  Takes a table and optionally an array of sequential indexes and gets the value at the end of the chain or nil if an index doesn't exist    
 		</td>
 	</tr>
 	<tr>
@@ -56,7 +56,7 @@ It defines the functions:
 	<tr>
 		<td>ModUtil.MapNilTable( InTable, NilTable )</td>
 		<td>    
-		﻿﻿	  Takes a table and maps all of the chained entries of NilTable that exist in InTable to nil    
+			  Takes a table and maps all of the chained entries of NilTable that exist in InTable to nil    
 		</td>
 	</tr>
 	<tr>
