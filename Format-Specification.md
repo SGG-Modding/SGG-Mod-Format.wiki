@@ -178,13 +178,12 @@ local function doMakeEdit()
 end
 OnAnyLoad{ doMakeEdit }
 ```
-or the shorthand
+or the shorthand from [`ModUtil`](https://github.com/MagicGonads/sgg-mod-format/wiki/ModUtil-Documentation)
 ```lua
 ModUtil.LoadOnce( function()
 	... -- function definitions and feature control
 end)
 ```
-(ModUtil is explained in more detail further into this document)
 
 ## Global Overrides
 
@@ -206,7 +205,7 @@ local function doMakeEdit()
 end
 OnAnyLoad{ doMakeEdit }
 ```
-or the shorthand
+or the shorthand from [`ModUtil`](https://github.com/MagicGonads/sgg-mod-format/wiki/ModUtil-Documentation)
 ```lua
 ModUtil.LoadOnce( function()
     ... -- all the necessary global table overwrites here
