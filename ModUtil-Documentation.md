@@ -2,7 +2,7 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 
 It defines the functions:
 - `ModUtil.LoadOnce( triggerFunction )`    
-    	Adds the supplied function to a list of functions to be loaded exactly once on the next load  
+    	Adds the supplied function to a list of functions to be loaded exactly once on the next load    
 ﻿﻿- `ModUtil.InvertTable( Table )`    
     	Takes a table and returns an inverse index of that table    	
 ﻿- `ModUtil.IsUnKeyed( Table )`    
