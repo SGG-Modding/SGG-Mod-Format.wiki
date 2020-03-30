@@ -70,9 +70,9 @@ It defines the functions:
 		</td>
 	</tr>
 	<tr>
-		<td>﻿ModUtil.WrapBaseFunction( baseFuncName, preFunc, postFunc, modObject )</td>
+		<td>﻿ModUtil.WrapBaseFunction( baseFuncName, wrapFunc, modObject )</td>
 		<td>    
-			  ﻿﻿Takes the name of a global function, optional two functions, and an optional global mod object and wraps the provided functions around the base function, stores callbacks and retains the old references   
+			  ﻿﻿Takes the name of a global function, a local function, and an optional global mod object and wraps the provided functions around the base function, stores callbacks and retains the old references   
 		</td>
 	</tr>
 </table>  
