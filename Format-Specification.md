@@ -395,6 +395,7 @@ function( args, out )
 	... - do stuff with args and out
 	return out
 end
+```
 
 ## Advantages
 
