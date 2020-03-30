@@ -106,8 +106,8 @@ For example:
 --[[
 Mod: Example Mod
 Author: Author (and co-authors or others worth crediting)
-	To install this mod place the script inside Content/Mods/MyModName/Scripts and
-	add "Import "../Mods/MyModName/Scripts/MyModName.lua"" to the end of "RoomManager.lua"
+	To install this mod place the script inside Content/Mods/MyModName/Scripts and add
+	"Import "../Mods/MyModName/Scripts/MyModName.lua"" to the end of "RoomManager.lua"
 	Or use the mod loader at LINK to automatically add it to the file.
 ]]
 ```
