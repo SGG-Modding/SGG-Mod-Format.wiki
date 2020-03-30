@@ -1,7 +1,6 @@
 Mod Utility is used by the format for [mapping tables](https://github.com/MagicGonads/sgg-mod-format/wiki/Format-Specification#mapping-tables) among other things.
 
 It defines the functions:
-```
 - ModUtil.LoadOnce( triggerFunction )	
 ﻿﻿	Adds the supplied function to a list of functions to be loaded exactly once on the next load	
 ﻿﻿- ModUtil.InvertTable( Table )	
@@ -23,6 +22,5 @@ It defines the functions:
 	﻿﻿Takes a table and maps all of the chained entries of NilTable that exist in InTable to nil	
 - ﻿ModUtil.MapSetTable( InTable, SetTable )	
 ﻿﻿	Takes a table and maps all of the chained entries of SetTable to entries in InTable	
-```
 
 Mod Utility is maintained [here](https://github.com/MagicGonads/sgg-mod-format/blob/master/Any/ModUtil.lua) and mirrored at the [hades nexus](https://www.nexusmods.com/hades/mods/edit/?id=27)
