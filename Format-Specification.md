@@ -172,6 +172,14 @@ This can get very complicated if you have features that rely on parts from other
 Other mods changing these config settings remotely (using the global mod object or accessors) cannot be used for feature control as the globals will already have been overwritten by the time that mod is loaded.    
 So you may want to do something like this:
 ```lua
+local function doMakeEdit()
+    ... -- function definitions and feature control
+    function doMakeEdit() end -- turn the function into a dud so it doesn't load again later
+end
+OnAnyLoad{ doMakeEdit }
+```
+or the shorthand
+```lua
 ModUtil.LoadOnce( function()
 	... -- function definitions and feature control
 end)
@@ -197,6 +205,12 @@ local function doMakeEdit()
     function doMakeEdit() end -- turn the function into a dud so it doesn't load excess later
 end
 OnAnyLoad{ doMakeEdit }
+```
+or the shorthand
+```lua
+ModUtil.LoadOnce( function()
+    ... -- all the necessary global table overwrites here
+end)
 ```
 
 If you are overwriting functions, you should let mods access the old function if they need to
