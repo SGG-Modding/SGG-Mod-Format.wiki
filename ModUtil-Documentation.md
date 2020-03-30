@@ -1,6 +1,6 @@
 Mod Utility is used by the format for [mapping tables](https://github.com/MagicGonads/sgg-mod-format/wiki/Format-Specification#mapping-tables) among other things.
 
-It defines the functions:
+It defines the functions:    
 `ModUtil.LoadOnce( triggerFunction )`    
     	Adds the supplied function to a list of functions to be loaded exactly once on the next load    
 
