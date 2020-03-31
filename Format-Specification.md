@@ -122,12 +122,15 @@ modName = {}
 SaveIgnores["modName"] = true
 ```
 
+Instead if you are using ModUtil do:
+```lua
+ModUtil.RegisterMod( modName )
+```
+
 It should be part of SaveIgnores so that functions defined in it don't get deleted when the game saves.    
 (And so that the table doesn't linger inside save data incorrectly indicating the mod is installed when it may not be)    
-It should be initialised as empty at the top of the file right after any comments.
-Its contents should be added by assignment after the local config, where appropriate in the code.    
-   
-For example:
+
+You can add things to this object using
 ```lua
 modName.Data = ...
 ```    
