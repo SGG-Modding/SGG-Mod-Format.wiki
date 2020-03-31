@@ -124,7 +124,7 @@ SaveIgnores["modName"] = true
 
 Instead if you are using ModUtil do:
 ```lua
-ModUtil.RegisterMod( modName )
+ModUtil.RegisterMod( "modName" )
 ```
 
 It should be part of SaveIgnores so that functions defined in it don't get deleted when the game saves.    
