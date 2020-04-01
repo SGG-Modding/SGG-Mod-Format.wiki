@@ -93,7 +93,7 @@ In this example ModUtil and LoadTest have lower priorities than 100 while CodexM
 
 ## Anchors & Hooks
 
-Will be relevant later for use with future modloader, ignore for now
+Will be relevant later if the feature can be realised by the mod importer. Ignore for now.
 
 ## Mod Information
 
