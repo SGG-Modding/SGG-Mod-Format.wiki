@@ -11,31 +11,31 @@ If so mods should be manually marking the appropriate tables using `ModUtil.Mark
 ### Variables
 <table>
 	<tr>
-		<td>ModUtil.AutoCollapse</td>
+		<td>ModUtil.AutoCollapse </td><td> boolean</td>
 		<td>    
 			  If ModUtil will automatically check for tables that need to be collapsed when changed by ModUtil functions 	
 		</td>
 	</tr>
 	<tr>
-		<td>ModUtil.Mods</td>
+		<td>ModUtil.Mods </td><td> table</td>
 		<td>    
 			  List of the registered mod objects in the order registered in
 		</td>
 	</tr>
 	<tr>
-		<td>ModUtil.ModOverrides</td>
+		<td>ModUtil.ModOverrides </td><td> table</td>
 		<td>    
 			  List by global of mods that used StoreOverride on the global before overwriting it
 		</td>
 	</tr>
 	<tr>
-		<td>ModUtil.WrapCallbacks</td>
+		<td>ModUtil.WrapCallbacks </td><td> table</td>
 		<td>    
 			  List by global function name of lists of mods that wrapped the function
 		</td>
 	</tr>
 	<tr>
-		<td>ModUtil.Anchors</td>
+		<td>ModUtil.Anchors </td><td> table</td>
 		<td>    
 			  Contains all the screen elements / obstacles / components created and managed by ModUtil
 		</td>
@@ -58,6 +58,12 @@ If so mods should be manually marking the appropriate tables using `ModUtil.Mark
 		<td>ModUtil.InvertTable( Table )</td>
 		<td>    
 			  Takes a table and returns an inverse index of that table    	
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.StoreOverride( globalName , modObject )</td>
+		<td>    
+			  Stores the current value of the global in the modObject and registers it with ModUtil    	
 		</td>
 	</tr>
 	<tr>
@@ -108,7 +114,17 @@ If so mods should be manually marking the appropriate tables using `ModUtil.Mark
 	</tr>
 </table> 
 
-#### Internal Functions
+#### Miscellaneous Functions
+<table>
+	<tr>
+		<td>ModUtil.RandomColor(rng)</td>
+		<td>    
+			  Returns a random color from Color table    	
+		</td>
+	</tr>
+</table>
+
+#### Management Functions
 <table>
 	<tr>
 		<td>ModUtil.IsUnKeyed( Table )</td>
@@ -140,10 +156,21 @@ If so mods should be manually marking the appropriate tables using `ModUtil.Mark
 ### Hades Specific Functions 
 <table>
 	<tr>
-		<td>ModUtil.CollapseMarked()</td>
+		<td>ModUtil.Hades.PrintStack( text, color, bgcol, delay, sound)</td>
 		<td>    
-			  Collapses all the tables marked by ModUtil and clears the list of tables marked for collapse    
-			  ModUtil automatically collapses marked tables on every load    
+			  Prints `text` to a list visible on a panel at the base of the screen. (Displays multiple prints at once)
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.Hades.PrintDisplay( text , delay, color )</td>
+		<td>    
+			  Prints text to the top left corner of the screen. (Can only display one at a time)
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.Hades.PrintOverhead(text, delay, color, dest)</td>
+		<td>    
+			  Prints text above dest (defaults to the player). (Can only display one at a time)
 		</td>
 	</tr>
 </table>
