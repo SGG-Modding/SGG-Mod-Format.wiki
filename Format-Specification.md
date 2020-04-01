@@ -395,7 +395,7 @@ ModUtil.WrapBaseFunction( "HasResource", function(baseFunc, name, amount )
 	return baseFunc(name, amount)
 end, LoadTest)
 ```
-(prints to debug list the name and amount checked when a function compares your resources)
+(Displays in a list the resource and amount checked when a function compares your resources)
 
 ## Advantages
 
