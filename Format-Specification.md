@@ -387,6 +387,17 @@ function( baseFunc, ... )
         -- should call baseFunc and capture its return at least once somewhere
 end
 ```
+So it might look like:
+```lua
+ModUtil.WrapBaseFunction( baseFuncName, 
+	function( baseFunc, ... )
+		-- can return at any point
+		... -- do stuff with baseFunc and the variables from the baseFunc
+        	-- should call baseFunc and capture its return at least once somewhere
+	end,
+modObject )
+```
+
 ## Advantages
 
 1. Base lua files do not need to be overwritten aside from the one import statement
