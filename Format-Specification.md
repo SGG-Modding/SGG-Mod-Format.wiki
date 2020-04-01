@@ -420,4 +420,4 @@ There are limitations to this format:
   (use feature control and store the old reference to better manage this)
 1. Raw (umnergable) assets like images/audio/font seemingly can't be imported/swapped from within the code so would need to be swapped by a loader
 
-It remains a priority to eliminate/mitigate them as soon as possible, however they will probably require intervention by the devs or patching the game executables (1 and 3 especially).
+It remains a priority to eliminate/mitigate them as soon as possible, however they will probably require intervention by the devs or patching the game executables.
