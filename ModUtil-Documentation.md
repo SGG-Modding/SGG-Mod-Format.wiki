@@ -9,10 +9,6 @@ If so mods should be manually marking the appropriate tables using `ModUtil.Mark
 ## Module Contents
 
 ### Variables
-		WrapCallbacks = {},
-		Mods = {},
-		ModOverrides = {},
-		Anchors = {},
 <table>
 	<tr>
 		<td>ModUtil.AutoCollapse</td>
