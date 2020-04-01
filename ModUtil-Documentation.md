@@ -154,7 +154,7 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 	<tr>
 		<td>ModUtil.Hades.PrintStack( text, color, bgcol, delay, sound)</td>
 		<td>    
-			  Prints `text` to a list visible on a panel at the base of the screen. (Displays multiple prints at once)
+			  Prints text to a list visible on a panel at the base of the screen. (Displays multiple prints at once)
 		</td>
 	</tr>
 	<tr>
