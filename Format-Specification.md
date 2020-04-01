@@ -379,15 +379,6 @@ modName.WrappedFunctions.BaseFunctionCall=BaseFunctionCall
 
 If you are using ModUtil:   
 All of the above can be automated by using `ModUtil.WrapBaseFunction( baseFuncName, wrapFunc, modObject )`.   
-The general form of wrapFunc is
-```lua
-function( baseFunc, ... )
-	-- can return at any point
-	... -- do stuff with baseFunc and the variables from the baseFunc
-        -- should call baseFunc and capture its return at least once somewhere
-end
-```
-So it might look like:
 ```lua
 ModUtil.WrapBaseFunction( baseFuncName, 
 	function( baseFunc, ... )
@@ -397,6 +388,14 @@ ModUtil.WrapBaseFunction( baseFuncName,
 	end,
 modObject )
 ```
+For example:
+```lua
+ModUtil.WrapBaseFunction( "HasResource", function(baseFunc, name, amount )
+	ModUtil.Hades.PrintStack( amount.." of "..name, Color.Green, Color.Black, 1 )
+	return baseFunc(name, amount)
+end, LoadTest)
+```
+(prints to debug list the name and amount checked when a function compares your resources)
 
 ## Advantages
 
