@@ -187,6 +187,7 @@ ModUtil.LoadOnce( function()
 	... -- function definitions and feature control
 end)
 ```
+This will make it so mods have a chance to overwrite your configs before the features are implemented.
 
 ## Global Overrides
 
