@@ -65,7 +65,7 @@ The mod importer will automatically import mods so users don't have to manually 
 Mods of this format must begin with 
 > -- IMPORT @ DEFAULT    
 
-`DEFAULT` can be replaced by the filename of a specific base file such as `"RoomManager.lua"`       
+`DEFAULT` can be replaced by (space separated) filenames of a specific base files such as `"RoomManager.lua"`       
 `IMPORT` indicates that the mod is to be loaded after that file is loaded with the `Import` keyword  
 
 This header is really just there so the mod importer [`importmods.py`](https://github.com/MagicGonads/sgg-mod-format/blob/master/importmods.py) knows what type of file this is supposed to be and where it is intended to go or be patched with if otherwise incapable of being imported by that loader  
