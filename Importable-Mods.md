@@ -12,5 +12,7 @@ Use them as reference for converting your mods and creating new mods.
 
 # Pyre
 
+- WIP: [VersusExtra](https://github.com/MagicGonads/sgg-mod-format/blob/master/Pyre/VersusExtra.lua)
+
 # Transistor
 
