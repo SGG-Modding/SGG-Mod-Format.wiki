@@ -33,7 +33,13 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 	<tr>
 		<td>ModUtil.Anchors </td><td> table</td>
 		<td>    
-			  Contains all the screen elements / obstacles / components created and managed by ModUtil
+			  Contains all the screen components that are created and managed by ModUtil and their data
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.GlobalConnector </td><td> table</td>
+		<td>    
+			  String that replaces "." when converting paths to global elements (default "__")
 		</td>
 	</tr>
 </table>
@@ -57,9 +63,15 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 		</td>
 	</tr>
 	<tr>
-		<td>ModUtil.StoreOverride( globalName , modObject )</td>
+		<td>ModUtil.Override( baseTable, IndexArray, modObject )</td>
 		<td>    
-			  Stores the current value of the global in the modObject and registers it with ModUtil    	
+			  Stores the current value of the item in the base table at the end of the index chain into the modObject and registers it with ModUtil    	
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.BaseOverride( basePath , modObject )</td>
+		<td>    
+			  Stores the current value of the global at basePath into the modObject and registers it with ModUtil    	
 		</td>
 	</tr>
 	<tr>
@@ -103,9 +115,15 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 		</td>
 	</tr> 
 	<tr>
-		<td>﻿ModUtil.WrapBaseFunction( baseFuncName, wrapFunc, modObject )</td>
+		<td>﻿ModUtil.WrapFunction( funcTable, funcIndexArray, wrapFunc, modObject )</td>
 		<td>    
-			  ﻿﻿Takes the name of a global function, a local function, and an optional global mod object and wraps the provided functions around the base function, stores callbacks and retains the old references   
+			  ﻿﻿Finds the function at the end of the index chain in the given table, a local function, and an optional global mod object and wraps the provided function around the table function, stores callbacks and retains the old references   
+		</td>
+	</tr>
+	<tr>
+		<td>﻿ModUtil.WrapBaseFunction( baseFuncPath, wrapFunc, modObject )</td>
+		<td>    
+			  ﻿﻿Takes the path to a global function, a local function, and an optional global mod object and wraps the provided function around the base function, stores callbacks and retains the old references   
 		</td>
 	</tr>
 </table> 
@@ -147,6 +165,24 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 			  ModUtil automatically collapses marked tables on every load    
 		</td>
 	</tr>
+	<tr>
+		<td>ModUtil.JoinIndexArrays( A, B )</td>
+		<td>    
+			  Joins the index array B to the end of the index array A
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.PathArray( Path )</td>
+		<td>    
+			  Converts a path (string sequence of indexes separated by ".") to an index array (sequence of indexes in a table)
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.JoinPath( Path )</td>
+		<td>    
+			  Joins a path (string sequence of indexes separated by ".") by replacing each "." with the global connector (default "__")
+		</td>
+	</tr>
 </table>
 
 ### Hades Specific Functions 
@@ -160,7 +196,7 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 	<tr>
 		<td>ModUtil.Hades.PrintDisplay( text , delay, color )</td>
 		<td>    
-			  Prints text to the top left corner of the screen. (Can only display one at a time)
+			  Prints text to the top of the screen. (Can only display one at a time)
 		</td>
 	</tr>
 	<tr>
@@ -169,4 +205,12 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 			  Prints text above dest (defaults to the player). (Can only display one at a time)
 		</td>
 	</tr>
+
+ModUtil.Hades.OpenMenu( group, closeFunc )
+ModUtil.Hades.PostOpenMenu( group )
+ModUtil.Hades.CloseMenu( screen, button )
+ModUtil.Hades.DimMenu( screen )
+ModUtil.Hades.UndimMenu( screen )
+ModUtil.Hades.NewMenuYesNo( name, yesFunc, noFunc, closeFunc, title, body, yesText, noText, icon, iconScale)
+ModUtil.Hades.CloseMenuYesNo( screen, button )
 </table>
