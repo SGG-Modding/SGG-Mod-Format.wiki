@@ -132,11 +132,11 @@ It should be part of SaveIgnores so that functions defined in it don't get delet
 
 You can add things to this object using
 ```lua
-modName.Data = ...
+modObject.Data = ...
 ```    
 or
 ```lua
-function modName.Function( ... )
+function modObject.Function( ... )
 	...
 end
 ```
@@ -216,14 +216,14 @@ ModUtil.LoadOnce( function()
 end)
 ```
 
-If you are overwriting functions, you should let mods access the old function if they need to
+If you are completely overwriting functions or base tables, you should store it so other mods can access the original if they need to:
 ```lua
-modName.Overrides = {}
+modObject.Overrides = {}
 ...
-modName.Overrides.BaseFunctionCallName=BaseFunctionCall
-... -- override BaseFunctionCall
+modObject.Overrides.BaseName=BaseObject
+... -- override BaseObject
 ```
-Summarised by ModUtil as `ModUtil.BaseOverride( BaseFunctionCallName , modObject )`
+Summarised by ModUtil as `ModUtil.BaseOverride( BaseName , modObject )`
 
 ## Mapping Tables
 
