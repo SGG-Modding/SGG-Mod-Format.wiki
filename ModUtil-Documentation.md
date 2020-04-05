@@ -2,6 +2,8 @@ Mod Utility is maintained [here](https://github.com/MagicGonads/sgg-mod-format/b
 
 Mod Utility is used by the format for [mapping tables](https://github.com/MagicGonads/sgg-mod-format/wiki/Format-Specification#mapping-tables) and [wrapping functions](https://github.com/MagicGonads/sgg-mod-format/wiki/Format-Specification#wrapping-functions) among other things.
 
+It is confirmed to work on both Pyre and Hades
+
 ## Module Contents
 
 ### Variables
