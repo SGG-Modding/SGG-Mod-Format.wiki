@@ -205,12 +205,55 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 			  Prints text above dest (defaults to the player). (Can only display one at a time)
 		</td>
 	</tr>
-
-ModUtil.Hades.OpenMenu( group, closeFunc )
-ModUtil.Hades.PostOpenMenu( group )
-ModUtil.Hades.CloseMenu( screen, button )
-ModUtil.Hades.DimMenu( screen )
+	<tr>
+		<td>ModUtil.Hades.OpenMenu( group, closeFunc )</td>
+		<td>    
+			  Begins setup for opening a Menu of a unique group name, closeFunc is called after the menu is closed and after a room transition (which closes all menus forcibly)
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.Hades.PostOpenMenu( group )</td>
+		<td>    
+			  Ends setup for opening a ModUtil Menu, run after you have attached all the components you want to the menu.
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.Hades.CloseMenu( screen, button )</td>
+		<td>    
+			  Safely closes a Menu without breaking input or other menus and calls the closeFunc.
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.Hades.DimMenu( screen )</td>
+		<td>    
+			  Adds a dim layer behind the screen, must be run before other elements so it is drawn behind them.
+		</td>
+	</tr>
+	<tr>
+		<td> </td>
+		<td>    
+			  b
+		</td>
+	</tr>
 ModUtil.Hades.UndimMenu( screen )
+	<tr>
+		<td> </td>
+		<td>    
+			  Makes the dim added by DimMenu completely transparent (to keep the layer order the same)
+		</td>
+	</tr>
 ModUtil.Hades.NewMenuYesNo( name, yesFunc, noFunc, closeFunc, title, body, yesText, noText, icon, iconScale)
+	<tr>
+		<td> </td>
+		<td>    
+			  Creates a stackable Yes/No dialog, use may require a tutorial unto itself.
+		</td>
+	</tr>
 ModUtil.Hades.CloseMenuYesNo( screen, button )
+	<tr>
+		<td> </td>
+		<td>    
+			  Closes a Yes/No dialog, called after any of its three buttons are pressed.
+		</td>
+	</tr>
 </table>
