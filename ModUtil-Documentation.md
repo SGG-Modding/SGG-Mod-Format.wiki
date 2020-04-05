@@ -107,7 +107,7 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 	<tr>
 		<td>ModUtil.GlobaliseFuncs( Table, Path )</td>
 		<td>    
-			  Takes a table and creates globals that point to every function in it (so buttons can call them). Path is used internally for recursion.
+			  Takes a table and creates globals that point to every function in it (so buttons can call them). Path must be the path to the table.
 		</td>
 	</tr>
 </table>
