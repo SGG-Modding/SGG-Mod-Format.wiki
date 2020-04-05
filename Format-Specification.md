@@ -218,11 +218,12 @@ end)
 
 If you are overwriting functions, you should let mods access the old function if they need to
 ```lua
-modName.BaseFunctions = {}
+modName.Overrides = {}
 ...
-modName.BaseFunctions.BaseFunctionCall=BaseFunctionCall
+modName.Overrides.BaseFunctionCallName=BaseFunctionCall
 ... -- override BaseFunctionCall
 ```
+Summarised by ModUtil as `ModUtil.BaseOverride( BaseFunctionCallName , modObject )`
 
 ## Mapping Tables
 
