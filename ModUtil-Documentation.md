@@ -95,6 +95,18 @@ It is confirmed to work on both Pyre and Hades
 		</td>
 	</tr>
 	<tr>
+		<td>ModUtil.PathGet( Path )</td>
+		<td>    
+			  Returns the value at the path.    
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.PathSet( Path, Value )</td>
+		<td>    
+			  Sets the value at the path.    
+		</td>
+	</tr>
+	<tr>
 		<td>ModUtil.MapNilTable( InTable, NilTable )</td>
 		<td>    
 			  Takes a table and maps all of the chained entries of NilTable that exist in InTable to nil    
