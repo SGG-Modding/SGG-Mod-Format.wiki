@@ -105,6 +105,12 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 		</td>
 	</tr>
 	<tr>
+		<td>ModUtil.GlobalisePath( Path )</td>
+		<td>    
+			  Takes a path and creates a global at the joined path that points to the object at the path.
+		</td>
+	</tr>
+	<tr>
 		<td>ModUtil.GlobaliseFuncs( Table, Path )</td>
 		<td>    
 			  Takes a table and creates globals that point to every function in it (so buttons can call them). Path must be the path to the table.
@@ -242,28 +248,19 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 		</td>
 	</tr>
 	<tr>
-		<td> </td>
-		<td>    
-			  b
-		</td>
-	</tr>
-ModUtil.Hades.UndimMenu( screen )
-	<tr>
-		<td> </td>
+		<td>ModUtil.Hades.UndimMenu( screen )</td>
 		<td>    
 			  Makes the dim added by DimMenu completely transparent (to keep the layer order the same)
 		</td>
 	</tr>
-ModUtil.Hades.NewMenuYesNo( name, yesFunc, noFunc, closeFunc, title, body, yesText, noText, icon, iconScale)
 	<tr>
-		<td> </td>
+		<td>ModUtil.Hades.NewMenuYesNo( name, yesFunc, noFunc, closeFunc, title, body, yesText, noText, icon, iconScale)</td>
 		<td>    
 			  Creates a stackable Yes/No dialog, use may require a tutorial unto itself.
 		</td>
 	</tr>
-ModUtil.Hades.CloseMenuYesNo( screen, button )
 	<tr>
-		<td> </td>
+		<td>ModUtil.Hades.CloseMenuYesNo( screen, button )</td>
 		<td>    
 			  Closes a Yes/No dialog, called after any of its three buttons are pressed.
 		</td>
