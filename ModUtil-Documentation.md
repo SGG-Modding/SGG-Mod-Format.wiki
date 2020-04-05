@@ -52,6 +52,12 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 			  Registers/creates a global table , adds it to save ignores, and tracks it.   	
 		</td>
 	</tr>
+	<tr>
+		<td>ModUtil.GlobaliseModFuncs( modObject )</td>
+		<td>    
+			  Creates globals that point to every extant function in the mod (so buttons can call them)	
+		</td>
+	</tr>
 </table>
 
 #### Data Functions:
@@ -96,6 +102,12 @@ Mod Utility is used by the format for [mapping tables](https://github.com/MagicG
 		<td>ModUtil.MapSetTable( InTable, SetTable )</td>
 		<td>    
 			  Takes a table and maps all of the chained entries of SetTable to entries in InTable   
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.GlobaliseFuncs( Table, Path )</td>
+		<td>    
+			  Takes a table and creates globals that point to every function in it (so buttons can call them). Path is used internally for recursion.
 		</td>
 	</tr>
 </table>
