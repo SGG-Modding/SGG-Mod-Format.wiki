@@ -151,7 +151,7 @@ It is confirmed to work on both Pyre and Hades
 	<tr>
 		<td>ModUtil.Restore( baseTable, IndexArray )</td>
 		<td>    
-			  Restores the previous value of the item in the base table at the end of the index chain since the last override.
+			  Restores the previous value of the item in the base table at the end of the index chain since the last override. Returns the current override.
 		</td>
 	</tr>
 	<tr>
@@ -163,7 +163,7 @@ It is confirmed to work on both Pyre and Hades
 	<tr>
 		<td>ModUtil.BaseRestore( basePath )</td>
 		<td>    
-			  Restores the previous value of the global at Path since the last override.
+			  Restores the previous value of the global at Path since the last override. Returns the current override.
 		</td>
 	</tr>
 </table>
@@ -183,15 +183,26 @@ It is confirmed to work on both Pyre and Hades
 		</td>
 	</tr> 
 	<tr>
-		<td>﻿ModUtil.WrapFunction( funcTable, funcIndexArray, wrapFunc, modObject )</td>
+		<td>﻿ModUtil.WrapFunction( funcTable, IndexArray, wrapFunc, modObject )</td>
 		<td>    
 			  ﻿﻿Finds the function at the end of the index chain in the given table, a local function, and an optional global mod object and wraps the provided function around the table function, stores callbacks and retains the old references   
+		</td>
+	</tr>
+		<td>﻿ModUtil.UnwrapFunction( funcTable, IndexArray )</td>
+		<td>    
+			  ﻿﻿Restores the function at the end of the index chain in the given table to what it was before the latest wrap. Returns the current wrap.
 		</td>
 	</tr>
 	<tr>
 		<td>﻿ModUtil.WrapBaseFunction( baseFuncPath, wrapFunc, modObject )</td>
 		<td>    
 			  ﻿﻿Takes the path to a global function, a local function, and an optional global mod object and wraps the provided function around the base function, stores callbacks and retains the old references   
+		</td>
+	</tr>
+	</tr>
+		<td>﻿ModUtil.UnwrapFunction( baseFuncPath )</td>
+		<td>    
+			  ﻿﻿Restores the global function at the end of path to what it was before the latest wrap. Returns the current wrap.
 		</td>
 	</tr>
 </table> 
