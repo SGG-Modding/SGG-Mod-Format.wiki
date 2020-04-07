@@ -216,14 +216,7 @@ ModUtil.LoadOnce( function()
 end)
 ```
 
-If you are completely overwriting functions or base tables, you should store it so other mods can access the original if they need to:
-```lua
-modObject.Overrides = {}
-...
-modObject.Overrides.BaseName=BaseObject
-... -- override BaseObject
-```
-Summarised by ModUtil as `ModUtil.BaseOverride( BaseName , modObject )`
+If you are completely overwriting functions or base tables, you should store it so other mods can access the original if they need to using `ModUtil.BaseOverride( basePath, Value , modObject )`
 
 ## Mapping Tables
 
@@ -369,18 +362,9 @@ end
 (Modifies the argument `amount` before sending it back into the original function)
 
 One drawback of wrapping your functions means that another mod can't edit your changes without also overriding the original function.    
-If you want a mod to be able to modify your changes safely then add the base function and the wrapped function to the global mod object:    
-```lua
-modName.BaseFunctions = {}
-modName.WrappedFunctions = {}
-...
-... -- wrap BaseFunctionCall
-modName.BaseFunctions.BaseFunctionCall=baseBaseFunctionCall
-modName.WrappedFunctions.BaseFunctionCall=BaseFunctionCall
-```
+If you want a mod to be able to modify your changes safely then you should allow a module to keep track of all the wrappings that happen.
 
-If you are using ModUtil:   
-All of the above can be automated by using `ModUtil.WrapBaseFunction( baseFuncName, wrapFunc, modObject )`.   
+If you are using ModUtil use `ModUtil.WrapBaseFunction( baseFuncName, wrapFunc, modObject )`:   
 ```lua
 ModUtil.WrapBaseFunction( baseFuncName, 
 	function( baseFunc, ... )
