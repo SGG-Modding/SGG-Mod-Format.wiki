@@ -83,18 +83,6 @@ It is confirmed to work on both Pyre and Hades
 		</td>
 	</tr>
 	<tr>
-		<td>ModUtil.Override( baseTable, IndexArray, Value, modObject )</td>
-		<td>    
-			  Stores the current value of the item in the base table at the end of the index chain into ModUtil along with the new value and the mod object, then overwrites the value.
-		</td>
-	</tr>
-	<tr>
-		<td>ModUtil.BaseOverride( basePath , Value, modObject )</td>
-		<td>    
-			  Stores the current value of the global at Path into ModUtil along with the new value and the mod object and overwites the value.   	
-		</td>
-	</tr>
-	<tr>
 		<td>ModUtil.SafeGet( Table, IndexArray )</td>
 		<td>    
 			  Takes a table and optionally an array of sequential indexes and gets the value at the end of the chain or nil if an index doesn't exist    
@@ -152,6 +140,30 @@ It is confirmed to work on both Pyre and Hades
 		<td>ModUtil.GlobaliseFuncs( Table, Path )</td>
 		<td>    
 			  Takes a table and creates globals that point to every function in it (so buttons can call them). Path must be the path to the table.
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.Override( baseTable, IndexArray, Value, modObject )</td>
+		<td>    
+			  Stores the current value of the item in the base table at the end of the index chain into ModUtil along with the new value and the mod object, then overwrites the value.
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.Restore( baseTable, IndexArray )</td>
+		<td>    
+			  Restores the previous value of the item in the base table at the end of the index chain since the last override.
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.BaseOverride( basePath , Value, modObject )</td>
+		<td>    
+			  Stores the current value of the global at Path into ModUtil along with the new value and the mod object and overwites the value.   	
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.BaseRestore( basePath )</td>
+		<td>    
+			  Restores the previous value of the global at Path since the last override.
 		</td>
 	</tr>
 </table>
