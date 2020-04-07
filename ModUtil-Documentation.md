@@ -282,7 +282,7 @@ It is confirmed to work on both Pyre and Hades
 	</tr>
 </table>
 
-### Hades Specific Content
+### Hades Specific Contents
 <table>
 	<tr>
 		<td>ModUtil.Hades.PrintStack( text, color, bgcol, delay, sound)</td>
