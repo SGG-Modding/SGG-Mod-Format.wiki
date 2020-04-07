@@ -56,6 +56,24 @@ It is confirmed to work on both Pyre and Hades
 			  Tables that will be collapsed on the next load.
 		</td>
 	</tr>
+	<tr>
+		<td>ModUtil.Transistor</td><td> table</td>
+		<td>    
+			  Table of Transistor specific contents, will be nil if the game isn't Transistor.
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.Pyre</td><td> table</td>
+		<td>    
+			  Table of Pyre specific contents, will be nil if the game isn't Pyre.
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.Hades</td><td> table</td>
+		<td>    
+			  Table of Hades specific contents, will be nil if the game isn't Hades.
+		</td>
+	</tr>
 </table>
 
 #### Setup Functions:
@@ -264,7 +282,7 @@ It is confirmed to work on both Pyre and Hades
 	</tr>
 </table>
 
-### Hades Specific Functions 
+### Hades Specific Content
 <table>
 	<tr>
 		<td>ModUtil.Hades.PrintStack( text, color, bgcol, delay, sound)</td>
