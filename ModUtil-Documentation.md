@@ -9,7 +9,7 @@ It is confirmed to work on both Pyre and Hades
 ### Variables
 <table>
 	<tr>
-		<td>ModUtil.AutoCollapse </td><td> boolean</td>
+		<td>ModUtil.config.AutoCollapse </td><td> boolean</td>
 		<td>    
 			  If ModUtil will automatically check for tables that need to be collapsed when changed by ModUtil functions 	
 		</td>
@@ -42,6 +42,18 @@ It is confirmed to work on both Pyre and Hades
 		<td>ModUtil.GlobalConnector </td><td> table</td>
 		<td>    
 			  String that replaces "." when converting paths to global elements (default "__")
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.FuncsToLoad </td><td> table</td>
+		<td>    
+			  Functions that will be ran once on the next load.
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.MarkedForCollapse </td><td> table</td>
+		<td>    
+			  Tables that will be collapsed on the next load.
 		</td>
 	</tr>
 </table>
