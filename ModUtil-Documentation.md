@@ -131,6 +131,18 @@ It is confirmed to work on both Pyre and Hades
 		</td>
 	</tr>
 	<tr>
+		<td>ModUtil.PathNilTable( Path, NilTable )</td>
+		<td>    
+			  Takes a table at the path and maps all of the chained entries of NilTable that exist in it to nil    
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.PathSetTable( Path, SetTable )</td>
+		<td>    
+			  Takes a table at the path and maps all of the chained entries of SetTable to entries in it   
+		</td>
+	</tr>
+	<tr>
 		<td>ModUtil.GlobalisePath( Path )</td>
 		<td>    
 			  Takes a path and creates a global at the joined path that points to the object at the path.
