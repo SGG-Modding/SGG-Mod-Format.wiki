@@ -71,15 +71,15 @@ It is confirmed to work on both Pyre and Hades
 		</td>
 	</tr>
 	<tr>
-		<td>ModUtil.Override( baseTable, IndexArray, modObject )</td>
+		<td>ModUtil.Override( baseTable, IndexArray, Value, modObject )</td>
 		<td>    
-			  Stores the current value of the item in the base table at the end of the index chain into the modObject and registers it with ModUtil    	
+			  Stores the current value of the item in the base table at the end of the index chain into ModUtil along with the new value and the mod object, then overwrites the value.
 		</td>
 	</tr>
 	<tr>
-		<td>ModUtil.BaseOverride( basePath , modObject )</td>
+		<td>ModUtil.BaseOverride( basePath , Value, modObject )</td>
 		<td>    
-			  Stores the current value of the global at basePath into the modObject and registers it with ModUtil    	
+			  Stores the current value of the global at Path into ModUtil along with the new value and the mod object and overwites the value.   	
 		</td>
 	</tr>
 	<tr>
