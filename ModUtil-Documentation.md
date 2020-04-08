@@ -303,7 +303,7 @@ It is confirmed to work on both Pyre and Hades
 		</td>
 	</tr>
 	<tr>
-		<td>ModUtil.Hades.OpenMenu( group, closeFunc )</td>
+		<td>ModUtil.Hades.OpenMenu( group, closeFunc, openFunc )</td>
 		<td>    
 			  Begins setup for opening a Menu of a unique group name, closeFunc is called after the menu is closed and after a room transition (which closes all menus forcibly)
 		</td>
@@ -333,7 +333,7 @@ It is confirmed to work on both Pyre and Hades
 		</td>
 	</tr>
 	<tr>
-		<td>ModUtil.Hades.NewMenuYesNo( name, yesFunc, noFunc, closeFunc, title, body, yesText, noText, icon, iconScale)</td>
+		<td>ModUtil.Hades.NewMenuYesNo( group, closeFunc, openFunc, yesFunc, noFunc, title, body, yesText, noText, icon, iconScale)</td>
 		<td>    
 			  Creates a stackable Yes/No dialog, use may require a tutorial unto itself.
 		</td>
