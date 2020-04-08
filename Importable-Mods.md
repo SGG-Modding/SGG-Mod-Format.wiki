@@ -7,6 +7,7 @@ Use them as reference for converting your mods and creating new mods.
 
 # Hades
 
+- [Bottle Fountain](https://www.nexusmods.com/hades/mods/28)
 - [Codex Mod](https://www.nexusmods.com/hades/mods/15)
 - [Magic's Edits](https://www.nexusmods.com/hades/mods/24)
 
