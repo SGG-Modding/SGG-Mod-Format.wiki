@@ -10,6 +10,7 @@ Use them as reference for converting your mods and creating new mods.
 - [Bottle Fountain](https://www.nexusmods.com/hades/mods/28)
 - [Climb Of Sisyphus](https://www.nexusmods.com/hades/mods/29)
 - [Codex Mod](https://www.nexusmods.com/hades/mods/15)
+- [God Among Fish](https://www.nexusmods.com/hades/mods/30/)
 - [Magic's Edits](https://www.nexusmods.com/hades/mods/24)
 
 # Pyre
