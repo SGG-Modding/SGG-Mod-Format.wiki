@@ -206,7 +206,7 @@ It is confirmed to work on both Pyre and Hades
 			  ﻿﻿Finds the function at the end of the index chain in the given table, a local function, and an optional global mod object and wraps the provided function around the table function, stores callbacks and retains the old references   
 		</td>
 	</tr>
-	</tr>
+	<tr>
 		<td>﻿ModUtil.RewrapFunction( funcTable, IndexArray )</td>
 		<td>    
 			  ﻿Takes a function at the end of the index chain in the given table,﻿ iterates its the WrapCallback stack, reconstructing the wraps on top of a possibly changed base function.
