@@ -206,6 +206,13 @@ It is confirmed to work on both Pyre and Hades
 			  ﻿﻿Finds the function at the end of the index chain in the given table, a local function, and an optional global mod object and wraps the provided function around the table function, stores callbacks and retains the old references   
 		</td>
 	</tr>
+	</tr>
+		<td>﻿ModUtil.RewrapFunction( funcTable, IndexArray )</td>
+		<td>    
+			  ﻿Takes a function at the end of the index chain in the given table,﻿ iterates its the WrapCallback stack, reconstructing the wraps on top of a possibly changed base function.
+		</td>
+	</tr>
+	<tr>
 		<td>﻿ModUtil.UnwrapFunction( funcTable, IndexArray )</td>
 		<td>    
 			  ﻿﻿Restores the function at the end of the index chain in the given table to what it was before the latest wrap. Returns the current wrap.
@@ -218,13 +225,13 @@ It is confirmed to work on both Pyre and Hades
 		</td>
 	</tr>
 	</tr>
-		<td>﻿ModUtil.RewrapFunction( baseFuncPath )</td>
+		<td>﻿ModUtil.RewrapBaseFunction( baseFuncPath )</td>
 		<td>    
-			  ﻿﻿Iterates over the WrapCallback stack, reconstructing the wraps on top of a possibly changed base function.
+			  ﻿﻿Takes the path to a global function, iterates over its WrapCallback stack, reconstructing the wraps on top of a possibly changed base function.
 		</td>
 	</tr>
 	</tr>
-		<td>﻿ModUtil.UnwrapFunction( baseFuncPath )</td>
+		<td>﻿ModUtil.UnwrapBaseFunction( baseFuncPath )</td>
 		<td>    
 			  ﻿﻿Restores the global function at the end of path to what it was before the latest wrap. Returns the current wrap.
 		</td>
