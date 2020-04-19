@@ -230,7 +230,7 @@ It is confirmed to work on both Pyre and Hades
 			  ﻿﻿Takes the path to a global function, iterates over its WrapCallback stack, reconstructing the wraps on top of a possibly changed base function.
 		</td>
 	</tr>
-	</tr>
+	<tr>
 		<td>﻿ModUtil.UnwrapBaseFunction( baseFuncPath )</td>
 		<td>    
 			  ﻿﻿Restores the global function at the end of path to what it was before the latest wrap. Returns the current wrap.
