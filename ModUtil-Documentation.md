@@ -218,6 +218,12 @@ It is confirmed to work on both Pyre and Hades
 		</td>
 	</tr>
 	</tr>
+		<td>﻿ModUtil.RewrapFunction( baseFuncPath )</td>
+		<td>    
+			  ﻿﻿Iterates over the WrapCallback stack, reconstructing the wraps on top of a possibly changed base function.
+		</td>
+	</tr>
+	</tr>
 		<td>﻿ModUtil.UnwrapFunction( baseFuncPath )</td>
 		<td>    
 			  ﻿﻿Restores the global function at the end of path to what it was before the latest wrap. Returns the current wrap.
