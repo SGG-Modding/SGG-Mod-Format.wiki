@@ -23,13 +23,13 @@ It is confirmed to work on both Pyre and Hades
 	<tr>
 		<td>ModUtil.ModOverrides </td><td> table</td>
 		<td>    
-			  List by global of mods that used StoreOverride on the global before overwriting it
+			  List by mirrored index of information about mods that override the value.
 		</td>
 	</tr>
 	<tr>
 		<td>ModUtil.WrapCallbacks </td><td> table</td>
 		<td>    
-			  List by global function name of lists of mods that wrapped the function
+			  List by mirrored index of information about mods that wrap the function.
 		</td>
 	</tr>
 	<tr>
