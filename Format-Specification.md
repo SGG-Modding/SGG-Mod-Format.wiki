@@ -39,7 +39,7 @@
 
 ---
 ## Mod File
-The mod importer will read the "modfile.txt" file in your mod's folder.
+The mod importer (modimporter.py) will read the "modfile.txt" file in your mod's folder.
 
 The simplest file to import all the lua scripts in the folder "Scripts" in your mod's folder:
 ```
