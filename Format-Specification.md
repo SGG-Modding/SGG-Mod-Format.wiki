@@ -1,9 +1,9 @@
 <table>
 	<tr>
-		<td><a href = "#importing">Importing</a></td>
+		<td><a href = "#mod-file">Mod File</a></td>
 	</tr>   
 	<tr>
-		<td><a href = "#import-header">Import Header</a></td>
+		<td><a href = "#importing">Importing</a></td>
 	</tr>   
 	<tr>
 		<td><a href = "#anchors--hooks">Anchors & Hooks</a></td>
@@ -38,6 +38,36 @@
 </table>
 
 ---
+## Mod File
+The mod importer will read the "modfile.txt" file in your mod's folder.
+
+The simplest file to import all the lua scripts in the folder "Scripts" in your mod's folder:
+```
+Import "Scripts"
+```
+
+More generally
+```
+Import <files or folders>
+```
+
+Modifiers you can use before Import are:
+```
+Load Priority <number>
+
+To <files or folders>
+```
+
+The mod file can also be used to merge sjson files
+```
+To <some base sjson>
+SJSON Rem <a mod's sjson>
+SJSON Map <a mod's sjson>
+```
+More details will be given later
+
+---
+
 ## Importing
 This format allows mods to be imported rather than as replacements of the base files.    
 It provides a standard by which to better integrate multiple mods together.
@@ -57,39 +87,6 @@ Mods should create their own folder in `Mods` that includes the folder `Scripts`
 So a typical mod would be placed in `Content/Scripts/Mods`    
 and the main script file this format pertains to would be placed in `Content/Mods/ModName/Scripts`    
 And to import that script file you would add `"Import "../Mods/ModName/Scripts/ModName.lua"` to the end of some base script
-
-## Import Header
-The import header is to tell the mod importer how to treat this file.
-The mod importer will automatically import mods so users don't have to manually go through the steps of adding import lines.
-
-Mods of this format must begin with 
-> -- IMPORT @ DEFAULT    
-
-`DEFAULT` can be replaced by (space separated) filenames of a specific base files such as `"RoomManager.lua"`       
-`IMPORT` indicates that the mod is to be loaded after that file is loaded with the `Import` keyword  
-
-This header is really just there so the mod importer [`importmods.py`](https://github.com/MagicGonads/sgg-mod-format/blob/master/importmods.py) knows what type of file this is supposed to be and where it is intended to go or be patched with if otherwise incapable of being imported by that loader  
-
-Optionally mods can place under this header a comment
-> -- PRIORITY N    
-
-Where `N` is some integer (or float/decimal). By default mods have priority 100.    
-Lower priorities get loaded first among the same import file. (And loaded alphabetically if they have the same priority)
-
-The mod importer should output something like this:   
-```
-Adding import statements for Hades mods...
-
-RoomManager.lua
- #1     ../Mods/ModUtil/Scripts/ModUtil.lua
- #2     ../Mods/TESTING/Scripts/LoadTest.lua
- #3     ../Mods/CodexMenu_PonyWarrior/Scripts/CodexMenu.lua
- #4     ../Mods/modMagicEdits/Scripts/modMagicEdits.lua
-
-1 files import a total of 4 mods.
-Press any key to end program...
-```
-In this example ModUtil and LoadTest have lower priorities than 100 while CodexMenu and modMagicEdits have default priority.
 
 ## Anchors & Hooks
 
