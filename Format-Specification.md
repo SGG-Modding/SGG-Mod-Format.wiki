@@ -391,7 +391,11 @@ end, LoadTest)
 1. Updates will not force mods to update as often
 1. Mods do not need to include all the things that they did not edit from the base
 1. Mods can edit eachother
-1. The loader can merge sjson files so many of the advantages for lua scripts also apply to that too.
+1. The loader can map sjson files so many of the advantages for lua scripts also apply to that too:
+   * Same capabilities as mapping data tables
+   * Don't need to include things not edited from the base
+   * Mods can edit eachother
+   * Re-installation is simple (but not as simple as for lua files)
 
 ## Limitations
 
