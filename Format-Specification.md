@@ -391,14 +391,15 @@ end, LoadTest)
 1. Updates will not force mods to update as often
 1. Mods do not need to include all the things that they did not edit from the base
 1. Mods can edit eachother
+1. The loader can merge sjson files so many of the advantages for lua scripts also apply to that too.
 
 ## Limitations
 
 There are limitations to this format:
 1. It is not possible to delete specific hook calls from the base files or other mod files   
   (or overwrite/replace/modify specific hook calls)
-1. Changes to the xml, sjson and other asset files cannot be incorporated into this format directly    
-  (so a way to implement the intent of these changes through scripts is required)
+1. Changes to the xml and other asset files cannot be incorporated into this format directly    
+  (sjson can be incorporated externally through the loader now though! xml soon to come)
 1. It is not possible to add your own code to the middle of an existing function without overwriting it entirely   
   (use feature control and store the old reference to better manage this)
 1. Raw (umnergable) assets like images/audio/font seemingly can't be imported/swapped from within the code so would need to be swapped by a loader
