@@ -88,9 +88,9 @@ The only challenge is implementing all our desired changes from outside of the s
 Mods should ideally assume that they will be placed inside `Mods` folder in `Content`    
 Mods should create their own folder in `Mods` that includes the folder `Scripts` and whatever else they may need to integrate with the original game content.     
 
-So a typical mod would be placed in `Content/Scripts/Mods`    
-and the main script file this format pertains to would be placed in `Content/Mods/ModName/Scripts`    
-And to import that script file you would add `"Import "../Mods/ModName/Scripts/ModName.lua"` to the end of some base script
+So a typical mod would be placed in `Content/Mods`    
+and the main script file this format pertains to would be placed in `Content/Mods/ModName`    
+And to import that script file you would add `"Import "../Mods/ModName/ModName.lua"` to the end of some base script
 
 ## Anchors & Hooks
 
