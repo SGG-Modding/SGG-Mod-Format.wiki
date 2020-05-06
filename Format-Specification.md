@@ -60,8 +60,13 @@ To <files or folders>
 
 The mod file can also be used to merge sjson files
 ```
-To <some base sjson>
+To <some sjson>
 SJSON <a mod's sjson>
+```
+and xml files
+```
+To <some xml>
+XML <a mod's xml>
 ```
 More details will be given later
 
