@@ -61,9 +61,7 @@ To <files or folders>
 The mod file can also be used to merge sjson files
 ```
 To <some base sjson>
-SJSON Rem <a mod's sjson>
-SJSON Map <a mod's sjson>
-SJSON Rep <a mod's sjson>
+SJSON <a mod's sjson>
 ```
 More details will be given later
 
