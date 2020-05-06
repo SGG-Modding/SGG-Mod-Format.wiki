@@ -17,7 +17,7 @@ Mods marked with * currently rely on the old loader and need to be updated
 
 # Pyre
 
-- WIP: [VersusExtra*](https://github.com/MagicGonads/sgg-mod-format/blob/master/Pyre/VersusExtra.lua)
+- WIP: [VersusExtra](https://github.com/MagicGonads/sgg-mod-format/tree/master/Pyre/VersusExtra)
 
 # Transistor
 
