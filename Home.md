@@ -25,4 +25,4 @@ The main purpose is to provide information on the [format](https://github.com/Ma
 ### Articles
 *tells you about stuff*
 
-- [Importing Mods](https://github.com/MagicGonads/sgg-mod-format/wiki/Importing-Mods)
+- [On Importing Mods](https://github.com/MagicGonads/sgg-mod-format/wiki/On-Importing-Mods)
