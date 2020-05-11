@@ -36,10 +36,10 @@ The only challenge is implementing all our desired changes from outside of the s
 
 ## Global Mod Object
 
-The mod should create a global variable that shares the filename of the mod.
-Sub-modules from the mod can be sub-tables of this variable instead.
-This will be a table that stores its global functions and data that are not overwrites of base functions and data.
-Other mods can check if this global exists to check if this mod is installed and act accordingly.
+The mod should create a global variable that shares the filename of the mod.   
+Sub-modules from the mod can be sub-tables of this variable instead.   
+This will be a table that stores its global functions and data that are not overwrites of base functions and data.   
+Other mods can check if this global exists to check if this mod is installed and act accordingly.   
 
 ```lua
 modName = {}
