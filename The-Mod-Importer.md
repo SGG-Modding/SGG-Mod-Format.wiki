@@ -1,10 +1,26 @@
+<table>
+	<tr>
+		<td><a href = "#installation">Installation</a></td>
+	</tr>   
+	<tr>
+		<td><a href = "#features">Features</a></td>
+	</tr>   
+</table>
+
 ## Installation
+
+To find your game directory on **Steam**:
+1. go to your steam library
+1. right click the game
+1. click "Properties..."
+1. in the "Local Files" tab:
+1. "Browse Local Files..."
 
 The Mod Importer requires [Python](https://www.python.org/downloads/) 3.4 or higher.
 Install it with recommended/full settings.
 
 0. Install python and install the [SJSON module](https://github.com/MagicGonads/sgg-mod-format/wiki/The-Mod-Importer/#sjson-module) if you need it
-1. Save [`modimporter.py`](https://raw.githubusercontent.com/MagicGonads/sgg-mod-format/master/modimporter.py) into the `Content` folder
+1. Save [`modimporter.py`](https://raw.githubusercontent.com/MagicGonads/sgg-mod-format/master/modimporter.py) into the `Content` folder in your game directory
 
 To use it to install mods, see [Installing Mods | The Mods Folder](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder)
 
@@ -18,6 +34,6 @@ Method 1: pip
 
 Method 2: local
 1. Download [the module from nexus](https://www.nexusmods.com/hades/mods/26?tab=files&file_id=151)
-2. Place the downloaded file in the `Content` folder
+2. *Extract* `sjson.py` from the downloaded file and place it in the `Content` folder in your game directory
 
 ## Features
