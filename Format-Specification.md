@@ -3,7 +3,7 @@
 
 * Mods can be for any of SuperGiantGames' games
 * Mods are a folder in `Content/Mods` with a name similar to the full name of the mod.       
-* Core mods must contain a [`modfile.txt`](https://github.com/MagicGonads/sgg-mod-format/wiki/Modfiles-%7C-modfile.txt) and 
+* Core mods must contain a [`modfile.txt`](https://github.com/MagicGonads/sgg-mod-format/wiki/Modfiles-%7C-modfile.txt)
 * Module mods may be included in core mods instead of containing a `modfile.txt`
 * Mods may include other mods and may import files outside of the mod folder
 * Mods may not include, import, or target files outside of the `Content` folder
