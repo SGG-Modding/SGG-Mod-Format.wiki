@@ -1,1 +1,1 @@
-## [Return Home](https://github.com/MagicGonads/sgg-mod-format/wiki)
+### [Return Home](https://github.com/MagicGonads/sgg-mod-format/wiki)
