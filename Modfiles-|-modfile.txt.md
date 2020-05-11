@@ -6,11 +6,11 @@ Mods intended as modules for other mods / included by other mods may not need th
 The mod importer (modimporter.py) will read the `modfile.txt` file in your mod's folder and implement the changes described by commands in it. 
 
 Any modfile is read with the following rules:
-1. `:` denotes the beginning and end of comments, comments are not ignored  
+1. `:` denotes the beginning and end of comments, comments are ignored  
 2. each non-empty line is a command
-3. indentation and spacing is ignored
+3. indentation and spacing is ignored (unless enclosed in quotes)
 
-The simplest file to import all the lua scripts in the folder "Scripts" in your mod's folder:   
+The simplest file to import all the lua scripts in the folder `Scripts` in your mod's folder:   
 ```
 Import "Scripts"
 ```
