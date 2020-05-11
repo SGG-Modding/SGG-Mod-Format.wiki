@@ -22,7 +22,7 @@ Sequence keywords are the values of the first entry:
 - "_delete"
   Removes the object mirrored in the original file
 - "_replace"
-  Replaces the object mirrored at the original file with itself
+  Replaces the object mirrored at the original file with itself (not including the keyword)
 
 ### Dictionaries
 
@@ -34,4 +34,4 @@ Dictionary keywords are keys with truthy values:
 - "_delete"
   Removes the object mirrored in the original file
 - "_replace"
-  Replaces the object mirrored at the original file with itself
+  Replaces the object mirrored at the original file with itself (not including the keyword)
