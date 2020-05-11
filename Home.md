@@ -21,6 +21,7 @@ The main purpose is to provide information on the [format](https://github.com/Ma
 ### Documentation
 *tells you what you can do*   
 
+- [Modfiles | modfile.txt](https://github.com/MagicGonads/sgg-mod-format/wiki/Modfiles-%7C-modfile.txt)
 - [ModUtil Documentation](https://github.com/MagicGonads/sgg-mod-format/wiki/ModUtil-Documentation)
 
 ### Articles
