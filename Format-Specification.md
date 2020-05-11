@@ -1,4 +1,4 @@
-***The wiki is under a rewrite so some information here may not be fully relevant***
+***The wiki is under a rewrite so some information here may not be fully relevant, return to [home](https://github.com/MagicGonads/sgg-mod-format/wiki/)***
 
 <table>
 	<tr>
