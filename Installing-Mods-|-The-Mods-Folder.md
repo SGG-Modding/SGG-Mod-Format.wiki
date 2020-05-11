@@ -18,3 +18,12 @@ Each mod in the `Mods` folder is itself a folder, mods should name this folder s
    
 When a mod is distributed it should be zipped containing this folder.
 Users can place that `.zip` in the `Mods` folder (marked purple) and *extract* it (resulting in the folders marked in green).
+
+## Mod Importer
+
+When ran, `modimporter.py` will scan the `Mods` folder for valid mods, and will implement the changes necessary to install those mods automatically.   
+
+It can be ran as many times as you want without messing anything up so it's a good idea to run it again every time the game or any mods update.   
+To uninstall mods simply remove them from the `Mods` folder and run the Mod Importer again.
+
+*Do not delete the Backups folder without also verifying the integrity of your game files*
