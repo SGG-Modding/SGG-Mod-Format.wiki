@@ -7,6 +7,9 @@
 	</tr>   
 </table>
 
+The Mod Importer is a python script designed to implement changes from formatted mod files into the game.   
+The goal is to be able to dynamically react to game updates and other mod updates, and making it easier to use multiple mods at the same time.
+
 ## Installation
 
 To find your game directory on **Steam**:
