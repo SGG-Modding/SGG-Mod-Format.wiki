@@ -5,6 +5,6 @@ Links
 [Mod Format](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification)    
 [ModUtil](https://github.com/MagicGonads/sgg-mod-format/wiki/ModUtil-Documentation)   
 
-#### Hades
+### Hades
 [Nexus](https://www.nexusmods.com/hades/)   
 [Modding Discord](https://discord.gg/KuMbyrN)
