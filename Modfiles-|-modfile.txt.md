@@ -1,0 +1,66 @@
+A modfile can be any plaintext file, but would typically be a `.txt`  
+
+Mods that are directly imported by the importer need to have a `modfile.txt` in its [Mod Folder](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder)   
+Mods intended as modules for other mods / included by other mods may not need this main modfile.
+ 
+The mod importer (modimporter.py) will read the `modfile.txt` file in your mod's folder and implement the changes described by commands in it. 
+
+Any modfile is read with the following rules:
+1. `:` denotes the beginning and end of comments, comments are not ignored  
+2. each non-empty line is a command
+3. indentation and spacing is ignored
+
+The simplest file to import all the lua scripts in the folder "Scripts" in your mod's folder:   
+```
+Import "Scripts"
+```
+
+The generic anatomy of a modfile may look something like this:
+```
+: Mod Name - 
+:   Author(s) - 
+: This mod does something...
+: Installation:
+:   ...
+:   ...
+
+Include <requesites>
+
+To <files>
+Load Priority <N>
+<Payload Command> <files or folders>
+...
+<Payload Command> <files or folders>
+
+Include <modules>
+```
+
+### Commands
+
+`Include` \<filenames\>    
+Parses the files as modfiles, executes everything in them in order before continuing to other commands.   
+You can use this to defer loading your mod to a separate file allowing users to quickly disable the mod from the main modfile.   
+Eg:   
+`Include "subfile.txt"`    
+
+`To` \<filenames\>   
+Sets any future payload commands to target these files   
+Defaults to the best generic choices for the game for lua scripts.   
+
+`Load` `Priority` \<N\>   
+Sets the priority of future payload commands   
+Default priority is 100, lower priority is loaded first.   
+
+### Payload Commands
+
+`Import` \<files or folders\>  
+File Format: [Lua](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-LUA)   
+Adds the files as import statements to the target files.   
+
+`SJSON` \<files or folders\>  
+File Format: [SJSON](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-SJSON)   
+Merges the SJSON of the files into the SJSON of the target files.
+
+`XML` \<files or folders\>  
+File Format: [XML](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-XML)   
+Merges the XML of the files into the XML of the target files.
