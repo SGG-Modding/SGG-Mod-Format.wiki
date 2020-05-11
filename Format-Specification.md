@@ -1,5 +1,6 @@
 *This page describes the requirements a mod must meet to be considered to be of this format*   
 *For information on the format see [On Importing Mods](https://github.com/MagicGonads/sgg-mod-format/wiki/On-Importing-Mods)*
+*For a list of mods that are in the format see [Importable Mods List](https://github.com/MagicGonads/sgg-mod-format/wiki/Importable-Mods-List)*
 
 * Mods can be for any of SuperGiantGames' games
 * Mods are a folder in `Content/Mods` with a name similar to the full name of the mod.       
