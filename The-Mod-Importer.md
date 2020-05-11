@@ -37,4 +37,4 @@ Method 2: local
 2. *Extract* `sjson.py` from the downloaded file and place it in the `Content` folder in your game directory
 
 ## Features
-* to be expaned upon *
+*to be expaned upon*
