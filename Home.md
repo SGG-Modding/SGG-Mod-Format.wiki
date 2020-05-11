@@ -6,3 +6,4 @@ The main purpose is to provide tutorials and documentation on the [format](https
 [Installing Mods | The Mods Folder](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder)
 
 ## Documentation:
+[ModUtil Documentation](https://github.com/MagicGonads/sgg-mod-format/wiki/ModUtil-Documentation)
