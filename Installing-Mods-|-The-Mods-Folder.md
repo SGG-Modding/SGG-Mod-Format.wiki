@@ -15,7 +15,7 @@ The `Content` folder may contain other files and folders depending on the game, 
 - Blue: Mod Importer and modules it uses (not part of the base game)
 - Yellow: Folders created/managed exclusively by the Mod Importer (not part of the base game)
 
-The Mods folder is not part of the base game and needs to be created by the user.
+The `Mods` folder is not part of the base game and needs to be created by the user.
 This folder is where the Mod Importer will look to find mods.
 
 ## Mods Folder
