@@ -88,7 +88,7 @@ We can add an import statement to the end of that script in order to load our mo
 The only challenge is implementing all our desired changes from outside of the source. (see [Limitations](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification#limitations))
 
 Mods should ideally assume that they will be placed inside `Mods` folder in `Content`    
-Mods should create their own folder in `Mods` that includes the folder `Scripts` and whatever else they may need to integrate with the original game content.     
+Mods should create their own folder in `Mods` that includes whatever they may need to integrate with the original game content.
 
 So a typical mod would be placed in `Content/Mods`    
 and the main script file this format pertains to would be placed in `Content/Mods/ModName`    
