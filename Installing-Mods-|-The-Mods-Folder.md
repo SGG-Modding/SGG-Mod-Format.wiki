@@ -28,5 +28,5 @@ When ran, `modimporter.py` will scan the `Mods` folder for valid mods, and will 
 It can be ran as many times as you want without messing anything up so it's a good idea to run it again every time the game or any mods update.   
 To uninstall mods simply remove them from the `Mods` folder and run the Mod Importer again.
 
-The Mod Importer creates a `Backup` folder which contains the original files before it edited them.
+The Mod Importer creates a `Backup` folder which contains the original files before it edited them.   
 *If you delete the Backup folder you should verify the integrity of game files / re-install the game*
