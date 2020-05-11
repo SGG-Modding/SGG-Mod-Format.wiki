@@ -1,3 +1,5 @@
+***The wiki is under a rewrite so some information here may not be fully relevant***
+
 <table>
 	<tr>
 		<td><a href = "#mod-file">Mod File</a></td>
