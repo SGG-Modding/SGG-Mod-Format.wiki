@@ -41,3 +41,5 @@ Method 2: local
 The Mod Importer loads a custom file type called a [Modfile](https://github.com/MagicGonads/sgg-mod-format/wiki/Modfiles-%7C-modfile.txt)
 
 At the moment, the importer is capable of adding import statements to lua files, and merging data from sjson and xml.
+
+For any such payload, the importer is able to sort mods based on priority, and in the future it will also be able to sort mods based on heirarchy and dependency.
