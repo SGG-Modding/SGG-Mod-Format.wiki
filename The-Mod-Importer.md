@@ -34,7 +34,8 @@ If you never need these mods, you do not need to have the module.
 Method 1: pip  
 1. open `cmd` or some other command shell
 2. enter the command `pip install sjson`   
-   (pip comes with the standard install of python)   
+   (pip comes with the standard install of python)
+   
 Method 2: local
 1. Download [the module from nexus](https://www.nexusmods.com/hades/mods/26?tab=files&file_id=151)
 2. *Extract* `sjson.py` from the downloaded file and place it in the `Content` folder in your game directory
