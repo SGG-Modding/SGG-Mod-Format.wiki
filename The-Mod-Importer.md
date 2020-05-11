@@ -37,4 +37,7 @@ Method 2: local
 2. *Extract* `sjson.py` from the downloaded file and place it in the `Content` folder in your game directory
 
 ## Features
-*to be expaned upon*
+
+The Mod Importer loads a custom file type called a [Modfile](https://github.com/MagicGonads/sgg-mod-format/wiki/Modfiles-%7C-modfile.txt)
+
+At the moment, the importer is capable of adding import statements to lua files, and merging data from sjson and xml.
