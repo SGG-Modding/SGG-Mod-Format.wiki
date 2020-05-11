@@ -3,7 +3,7 @@ Use them as reference for converting your mods and creating new mods.
 
 Mods marked with * currently rely on the old loader and need to be updated
 
-# Any (Hades, Pyre, Transistor)
+# Any (Hades, Pyre, Transistor, Bastion)
 
 - [Mod Utility](https://www.nexusmods.com/hades/mods/27)
 
@@ -22,3 +22,4 @@ Mods marked with * currently rely on the old loader and need to be updated
 
 # Transistor
 
+# Bastion
