@@ -47,4 +47,6 @@ At the moment, the importer is capable of adding import statements to lua files,
 
 For any such payload for each file it edits, the importer is able to sort mods based on priority, and in the future it will also be able to sort mods based on heirarchy and dependency.
 
-The importer will mark any files it edits, and refreshes them with backed up files until an update replaces them, at which point it reacts by incorporating the update's changes.
+The importer will mark any files it edits, and refreshes them with backed up files until an update replaces them, at which point it 'reacts' by incorporating the update's changes.   
+This reaction is not automatic though, it requires the user to re-run the program whenever this needs to happen.   
+The loader is able to be ran multiple times without causing issues so it encourages users to run it every now and then to resolve issues.
