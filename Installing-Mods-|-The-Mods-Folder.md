@@ -29,4 +29,4 @@ It can be ran as many times as you want without messing anything up so it's a go
 To uninstall mods simply remove them from the `Mods` folder and run the Mod Importer again.
 
 The Mod Importer creates a `Backup` folder which contains the original files before it edited them.
-*Do not delete the Backup folder without also verifying the integrity of your game files*
+*If you delete the Backup folder you should verify the integrity of game files / re-install the game*
