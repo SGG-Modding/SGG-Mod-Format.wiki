@@ -1,3 +1,10 @@
+To find your game directory on **Steam**:
+1. go to your steam library
+1. right click the game
+1. click "Properties..."
+1. in the "Local Files" tab:
+1. "Browse Local Files..."
+
 ## Content Folder
 
 Within the `Content` folder inside the game directory (for example Hades):    
