@@ -32,6 +32,8 @@ Users can place that `.zip` in the `Mods` folder (marked magenta) and *extract* 
 
 When ran, `modimporter.py` will scan the `Mods` folder for valid mods, and will implement the changes necessary to install those mods automatically.   
 
+It will only automatically import mods which have [`modfile.txt`](https://github.com/MagicGonads/sgg-mod-format/wiki/Modfiles-%7C-modfile.txt) because that is what it uses to know what changes to make.  
+
 ![Mod Importer](https://raw.githubusercontent.com/MagicGonads/sgg-mod-format/master/Images/ModImporter.png)   
 
 It can be ran as many times as you want without messing anything up so it's a good idea to run it again every time the game or any mods update.   
