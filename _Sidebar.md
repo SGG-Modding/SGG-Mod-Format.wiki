@@ -1,4 +1,4 @@
-### Links
+Links
 ---
 [Modlist](https://github.com/MagicGonads/sgg-mod-format/wiki/Importable-Mods)    
 [Installation](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder)   
