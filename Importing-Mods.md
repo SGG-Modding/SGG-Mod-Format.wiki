@@ -11,6 +11,7 @@
 
 
 This is a page discussing the methods and motivations behind the format and its advantages and limitations
+*to be expanded upon*
 
 ## Advantages
 
