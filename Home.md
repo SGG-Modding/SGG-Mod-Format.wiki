@@ -18,3 +18,8 @@ The main purpose is to provide information on the [format](https://github.com/Ma
 *tells you what you can do*   
 
 - [ModUtil Documentation](https://github.com/MagicGonads/sgg-mod-format/wiki/ModUtil-Documentation)
+
+### Articles
+*tells you about stuff*
+
+- [Importing Mods](https://github.com/MagicGonads/sgg-mod-format/wiki/Importing-Mods)
