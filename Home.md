@@ -1,9 +1,20 @@
 Welcome to the SuperGiantGames Mod Format wiki!
 
-The main purpose is to provide tutorials and documentation on the [format](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification) and its [implementations](https://github.com/MagicGonads/sgg-mod-format/wiki/Importable-Mods).
+The main purpose is to provide tutorials, guides and documentation on the [format](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification) and its [implementations](https://github.com/MagicGonads/sgg-mod-format/wiki/Importable-Mods).
 
-## Tutorials
-[Installing Mods | The Mods Folder](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder)
+[List of Mods in the Format](https://github.com/MagicGonads/sgg-mod-format/wiki/Importable-Mods)
 
-## Documentation
-[ModUtil Documentation](https://github.com/MagicGonads/sgg-mod-format/wiki/ModUtil-Documentation)
+### Tutorials
+*tells you how to do stuff*   
+
+- [Installing Mods | The Mods Folder](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder)
+
+### Guides
+*tells you both how to do stuff and what you can do*   
+
+- [The Mod Importer](https://github.com/MagicGonads/sgg-mod-format/wiki/The-Mod-Importer)
+
+### Documentation
+*tells you what you can do*   
+
+- [ModUtil Documentation](https://github.com/MagicGonads/sgg-mod-format/wiki/ModUtil-Documentation)
