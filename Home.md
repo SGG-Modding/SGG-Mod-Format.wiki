@@ -1,6 +1,6 @@
 Welcome to the SuperGiantGames Mod Format wiki!
 
-The main purpose is to provide information on the [format](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification) and its [implementations](https://github.com/MagicGonads/sgg-mod-format/wiki/Importable-Mods).
+The main purpose is to provide information on the [format](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification) and its [implementations](https://github.com/MagicGonads/sgg-mod-format/wiki/Importable-Mods-List).
 
 [List of Mods in the Format](https://github.com/MagicGonads/sgg-mod-format/wiki/Importable-Mods)
 
