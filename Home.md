@@ -8,6 +8,7 @@ The main purpose is to provide information on the [format](https://github.com/Ma
 *tells you how to do stuff*   
 
 - [Installing Mods | The Mods Folder](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder)
+- [File Format: Import (LUA)](https://github.com/MagicGonads/sgg-mod-format/wiki/File-Format:-Import-(LUA))
 
 ### Guides
 *tells you both how to do stuff and what you can do*   
