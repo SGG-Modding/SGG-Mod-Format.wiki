@@ -9,8 +9,8 @@ The main purpose is to provide information on the [format](https://github.com/Ma
 
 - [Installing Mods | The Mods Folder](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder)
 - [Import Type: LUA](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-LUA)
-- [Import Type: XML](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-XML)
 - [Import Type: SJSON](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-SJSON)
+- [Import Type: XML](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-XML)
 
 ### Guides
 *tells you both how to do stuff and what you can do*   
