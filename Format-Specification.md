@@ -8,6 +8,6 @@
 * Module mods may be included in core mods instead of containing `modfile.txt`
 * Mods may include other mods and may import files outside of the mod folder
 * Mods may not include, import, or target files outside of the `Content` folder
-* Mods must be importable such that the changes it needs to implement can be made using [The Mod Importer](https://github.com/MagicGonads/sgg-mod-format/wiki/The-Mod-Importer). 
+* The changes mods implement must be made using [The Mod Importer](https://github.com/MagicGonads/sgg-mod-format/wiki/The-Mod-Importer). 
 * Mods may rely on changes to any plaintext equivalents of [`.lua`](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-LUA), [`.sjson`](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-SJSON) or [`.xml`](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-XML) files    
 * Mods that rely on changes to any other files cannot be imported and are not part of this format.
