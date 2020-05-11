@@ -1,5 +1,5 @@
 [Modlist](https://github.com/MagicGonads/sgg-mod-format/wiki/Importable-Mods)    
-
+---
 [Installation](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder)
 
 [Mod Format](https://github.com/MagicGonads/ssg-mod-format/wiki/Format-Specification)    
