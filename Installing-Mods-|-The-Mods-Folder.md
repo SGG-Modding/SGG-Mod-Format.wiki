@@ -21,9 +21,12 @@ Users can place that `.zip` in the `Mods` folder (marked purple) and *extract* i
 
 ## Mod Importer
 
+(for installing the Mod Importer see [The Mod Importer](https://github.com/MagicGonads/sgg-mod-format/wiki/The-Mod-Importer))
+
 When ran, `modimporter.py` will scan the `Mods` folder for valid mods, and will implement the changes necessary to install those mods automatically.   
 
 It can be ran as many times as you want without messing anything up so it's a good idea to run it again every time the game or any mods update.   
 To uninstall mods simply remove them from the `Mods` folder and run the Mod Importer again.
 
-*Do not delete the Backups folder without also verifying the integrity of your game files*
+The Mod Importer creates a `Backup` folder which contains the original files before it edited them.
+*Do not delete the Backup folder without also verifying the integrity of your game files*
