@@ -1,1 +1,1 @@
-<a href = "#">Return To Top</a></td> | [Home](https://github.com/MagicGonads/sgg-mod-format/wiki)
+<a href = "">Return To Top</a></td> | [Home](https://github.com/MagicGonads/sgg-mod-format/wiki)
