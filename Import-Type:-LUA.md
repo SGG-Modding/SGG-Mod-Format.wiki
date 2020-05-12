@@ -141,7 +141,7 @@ ModUtil.LoadOnce( function()
 end)
 ```
 For example:
-```
+```lua
 MyMod = {}
 SaveIgnores["MyMod"]
 
@@ -157,7 +157,7 @@ end
 OnAnyLoad{ doMakeEdit }
 ```
 Or, using ModUtil:
-```
+```lua
 ModUtil.RegisterMod("MyMod")
 local config = {
   healthmult = 2
