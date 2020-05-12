@@ -24,7 +24,7 @@ This folder is where the Mod Importer will look to find mods.
 Each mod in the `Mods` folder is itself a folder, mods should name this folder similar to the full name of the mod.
    
 When a mod is distributed it should be zipped containing this folder.
-Users can place that `.zip` in the `Mods` folder (marked magenta) and *extract* it (resulting in the folders marked in green).
+Users can place that `.zip` in the `Mods` folder (marked magenta) and *extract* it (resulting in the folders marked in green). (The zipped files can then be removed)
 
 ## Mod Importer
 
