@@ -11,7 +11,7 @@ Mods marked with * currently rely on the old loader and need to be updated
 
 - [Bottle Fountain](https://www.nexusmods.com/hades/mods/28)
 - [Climb Of Sisyphus](https://www.nexusmods.com/hades/mods/29)
-- [Codex Mod*](https://www.nexusmods.com/hades/mods/15)
+- [Codex Mod](https://www.nexusmods.com/hades/mods/15)
 - [God Among Fish](https://www.nexusmods.com/hades/mods/30/)
 - [Magic's Edits](https://www.nexusmods.com/hades/mods/24)
 - [SuperGodKeepsakes*](https://www.nexusmods.com/hades/mods/31)
