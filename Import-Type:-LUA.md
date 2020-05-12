@@ -140,6 +140,34 @@ ModUtil.LoadOnce( function()
     ... -- all the necessary global table overwrites here
 end)
 ```
+For example:
+```
+MyMod = {}
+SaveIgnores["MyMod"]
+
+local config = {
+  healthmult = 2
+}
+MyMod.config = config
+
+local function doMakeEdit()
+    HeroData.health = HeroData.health * config.healthmult
+    function doMakeEdit() end
+end
+OnAnyLoad{ doMakeEdit }
+```
+Or, using ModUtil:
+```
+ModUtil.RegisterMod("MyMod")
+local config = {
+  healthmult = 2
+}
+MyMod.config = config
+ModUtil.LoadOnce( function()
+  HeroData.health = HeroData.health * config.healthmult
+end)
+```
+(multiplies the player's health by a configurable value, this value has a chance to be edited by other mods before the game loads)
 
 If you are completely overwriting functions or base tables, you should store it so other mods can access the original if they need to using `ModUtil.BaseOverride( basePath, Value , modObject )`
 
