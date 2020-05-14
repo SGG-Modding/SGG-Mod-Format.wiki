@@ -6,11 +6,12 @@ Mods intended as modules for other mods / included by other mods may not need th
 The mod importer (modimporter.py) will read the `modfile.txt` file in your mod's folder and implement the changes described by commands in it. 
 
 Any modfile is read with the following rules:
-1. Each non-empty line is a command if not contained in a multiline comment
+1. The unignored portions of each line is a command
+1. Empty commands are ignored
 1. Any of the below is only relevant if not enclosed by quotes `"` on the same line
 1. `-:` begins a multiline comment, everything including and beyond is ignored until and including `:-`
 1. `::` begins a line comment, the entire line from and including this point is ignored
-1. `;` forces the beginning of a new command
+1. `;` forces the beginning of a new command on the same line
 1. `,` acts like a space and are interchangable
 1. Indentation and excess spacing is ignored
 
