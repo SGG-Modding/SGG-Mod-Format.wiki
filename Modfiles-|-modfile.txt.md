@@ -8,8 +8,8 @@ The mod importer (modimporter.py) will read the `modfile.txt` file in your mod's
 Any modfile is read with the following rules:
 1. Each non-empty line is a command
 1. Any of the below is only relevant if not enclosed by quotes `"` on the same line
-1. `:` denotes the beginning and end of comments, comments are ignored
 1. `;` forces the beginning of a new line
+1. `:` denotes the beginning and end of comments, comments are ignored
 1. `,` acts like a space and are interchangable
 1. Indentation and excess spacing is ignored
 
