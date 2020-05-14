@@ -5,6 +5,8 @@ Mods intended as modules for other mods / included by other mods may not need th
  
 The mod importer (modimporter.py) will read the `modfile.txt` file in your mod's folder and implement the changes described by commands in it. 
 
+Syntax highlighting for modfiles for [Notepad++](https://notepad-plus-plus.org/) [UDL](https://npp-user-manual.org/docs/user-defined-language-system/) can be found [here](https://github.com/MagicGonads/sgg-mod-format/blob/master/modfile.xml)
+
 Any modfile is read with the following rules:
 1. The unignored portions of each line is a command
 1. Empty commands are ignored
