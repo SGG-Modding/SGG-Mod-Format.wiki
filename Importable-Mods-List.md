@@ -13,6 +13,7 @@ Mods marked with * currently rely on the old loader and need to be updated
 - [Climb Of Sisyphus](https://www.nexusmods.com/hades/mods/29)
 - [Codex Mod](https://www.nexusmods.com/hades/mods/15)
 - [God Among Fish](https://www.nexusmods.com/hades/mods/30/)
+- [Loot Choice Extender](https://www.nexusmods.com/hades/mods/32)
 - [Magic's Edits](https://www.nexusmods.com/hades/mods/24)
 - [SuperGodKeepsakes*](https://www.nexusmods.com/hades/mods/31)
 
