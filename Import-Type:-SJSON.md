@@ -89,7 +89,7 @@ Instead we have to set it to an object that contains the "_delete" keyword
   }
 }
 ```
-Will delete `MyKey`
+This will delete `MyKey`
 
 ## Keywords
 
