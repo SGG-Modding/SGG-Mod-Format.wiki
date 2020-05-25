@@ -57,8 +57,39 @@ Many sequences can be extended to contain more of the same kinds of values and w
   ]
 }
 ```
-This adds the entry "newvalue" to the end of `Sequence` in the original file
+This adds the entry `"newvalue"` to the end of `Sequence` in the original file
 
+If we want to replace a complicated object, the only time this may be a problem is when what we are replacing it with may merge with it.    
+To prevent merging that object, add the "_replace" keyword to it.    
+Instead of merging the keys and sub-keys and so forth, it will completely replace the original object 
+
+```lua
+{
+  Sequence = {
+    "_sequence"
+    3 = {
+      "_replace" = 1
+      MyKey = "newvalue"
+    }
+  }
+}
+```
+This will end up effectively deleting the keys `OtherKey` and `AnotherKey` because they were not contained in the object we are replacing it with.
+
+If we want to remove an index or key entirely, we cannot just set it to nil like we can in lua.
+You could replace the object it is contained within, but that can be dangerous and tedious if you only want to remove a few things and in different places.   
+Instead we have to set it to an object that contains the "_delete" keyword
+```lua
+{
+  Sequence = {
+    "_sequence"
+    3 = {
+      MyKey = ["_delete"]
+    }
+  }
+}
+```
+Will delete `MyKey`
 
 ## Keywords
 
