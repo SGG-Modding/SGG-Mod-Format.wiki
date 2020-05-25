@@ -46,7 +46,7 @@ So to change the value at `MyKey` to `"newvalue"`, this is the corresponding mer
 }
 ```
 Notice that `{` and `}` are used instead of `[` and `]`.   
-This is because the importer will convert this object that contains the keyword "_sequence" into a sequence.
+This is because the importer will convert this object that contains the keyword "_sequence" into a sequence.   
 The sequence it is converted into contains 'non existent' entries to pad out the indices not specified, this way it will not affect any values before the index you wanted to change.
 
 Many sequences can be extended to contain more of the same kinds of values and will be loaded into game like that, so we will also want to be able to add new entries to a sequence without having to know exactly how long the sequence is ahead of time, for this we can use the "_append" keyword, and this time we do not need to use an object to generate the sequence.
