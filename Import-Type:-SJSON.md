@@ -31,7 +31,7 @@ For all the following, let's say this is the original sjson file we want to modi
 }
 ```
 
-We have to be careful about sequences (lua tables with no keys, implictly has numeric keys), but objects are relatively simple (think of lua tables with static keys).   
+We have to be careful about sequences (like lua tables with no keys which implictly have numeric keys), but objects are relatively simple (think of lua tables with explicit keys).   
 For objects we merely have to write an object that contains the key and value we want, but for sequences we probably do not want to overwrite everything that comes before a certain index, so we have to use keywords.
 
 So to change the value at `MyKey` to `"newvalue"`, this is the corresponding merge sjson
