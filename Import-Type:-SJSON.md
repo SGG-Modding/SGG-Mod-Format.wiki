@@ -59,9 +59,9 @@ Many sequences can be extended to contain more of the same kinds of values and w
 ```
 This adds the entry `"newvalue"` to the end of `Sequence` in the original file
 
-If we want to replace a complicated object, the only time this may be a problem is when what we are replacing it with may merge with it.    
-To prevent merging that object, add the "_replace" keyword to it.    
-Instead of merging the keys and sub-keys and so forth, it will completely replace the original object 
+If we want to replace a value, the only time this may be a problem is when the values are the same type and are both containers (sequences or objects).    
+To prevent merging the containers, add the "_replace" keyword to it.    
+Instead of merging the keys and sub-keys and so forth, it will completely replace the original container.
 
 ```lua
 {
