@@ -76,6 +76,16 @@ Instead of merging the keys and sub-keys and so forth, it will completely replac
 ```
 This will end up effectively deleting the keys `OtherKey` and `AnotherKey` because they were not contained in the object we are replacing it with.
 
+```lua
+{
+  Sequence = [
+    "_replace"
+    "newvalue"
+  ]
+}
+```
+This replaces the entire `Sequence` sequence with a sequence that only contains "newvalue".
+
 If we want to remove an index or key entirely, we cannot just set it to nil like we can in lua.
 You could replace the object it is contained within, but that can be dangerous and tedious if you only want to remove a few things and in different places.   
 Instead we have to set it to an object that contains the "_delete" keyword
@@ -89,7 +99,7 @@ Instead we have to set it to an object that contains the "_delete" keyword
   }
 }
 ```
-This will delete `MyKey`
+This will delete `MyKey` only
 
 ## Keywords
 
