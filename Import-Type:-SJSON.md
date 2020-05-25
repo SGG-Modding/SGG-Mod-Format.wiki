@@ -48,6 +48,18 @@ Then to change the value at `MyKey` to `"newvalue"`, this is the corresponding m
 Notice that `{` and `}` are used instead of `[` and `]`.   
 This is because the importer will convert this object that contains the keyword "_sequence" into a sequence that contains 'non existent' entries which do not get mapped in all the indices needed to pad until the intended index specified by the numeric keys of this object.
 
+Many sequences can be extended to contain more of the same kinds of values and will be loaded into game like that, so we will also want to be able to add new entries to a sequence without having to know exactly how long the sequence is ahead of time, for this we can use the "_append" keyword, and this time we do not need to use an object to generate the sequence.
+```lua
+{
+  Sequence = [
+    "_append"
+    "newvalue"
+  ]
+}
+```
+This adds the entry "newvalue" to the end of `Sequence` in the original file
+
+
 ## Keywords
 
 ### Sequences
