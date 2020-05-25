@@ -110,9 +110,9 @@ Sequence keywords are the values of the first entry:
 - "_append"   
   Adds all its entries to the end of the sequence mirrored in the original file (if it is a sequence)
 - "_delete"
-  Removes the object mirrored in the original file
+  Removes the position mirrored in the original file
 - "_replace"
-  Replaces the object mirrored in the original file with itself (not including the keyword)
+  Replaces the container mirrored in the original file with itself (not including the keyword)
 
 ### Dictionaries
 
@@ -122,6 +122,6 @@ Dictionary keywords are keys with truthy values:
   Ignores all keys that are not stringified positive integers.  
   Keys that are positive integers are mapped to the entry at the integer value of the key in the sequence mirrored in the original file
 - "_delete"
-  Removes the object mirrored in the original file
+  Removes the position mirrored in the original file
 - "_replace"
-  Replaces the object mirrored in the original file with itself (not including the keyword)
+  Replaces the container mirrored in the original file with itself (not including the keyword)
