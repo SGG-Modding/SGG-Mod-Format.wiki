@@ -11,6 +11,43 @@
 
 ## Mirroring Structure
 
+To make only the changes you want to make to an sjson file, the sjson file to be merged must be constructed so it 'mirrors' the structure of the original file.
+
+This means that say you want to change a particular value, you must also construct all of the sequences and objects this value is contained within, but you only need to contain that particular key/value pair.
+
+We have to be careful about sequences (lua tables with no keys, implictly has numeric keys), but objects are relatively simple (think of lua tables with static keys).
+For objects we merely have to write an object that contains the key and value we want, but for sequences we probably do not want to overwrite everything that comes before a certain index so we have to use keywords.
+
+Eg this is the original sjson:
+```lua
+{
+  Sequence = [
+    102
+    250
+    {
+      OtherKey = 45
+      MyKey = "value"
+      AnotherKey = 20
+    }
+    -30.5
+  ]
+}
+```
+
+Then to change the value at `MyKey` to `"newvalue"`, this is the corresponding merge sjson
+```lua
+{
+  Sequence = {
+    "_sequence"
+    3 = {
+      MyKey = "newvalue"
+    }
+  }
+}
+```
+Notice that `{` and `}` are used instead of `[` and `]`.   
+This is because the importer will convert this object that contains the keyword "_sequence" into a sequence that contains 'non existent' entries which do not get mapped in all the indices needed to pad until the intended index specified by the numeric keys of this object.
+
 ## Keywords
 
 ### Sequences
@@ -22,7 +59,7 @@ Sequence keywords are the values of the first entry:
 - "_delete"
   Removes the object mirrored in the original file
 - "_replace"
-  Replaces the object mirrored at the original file with itself (not including the keyword)
+  Replaces the object mirrored in the original file with itself (not including the keyword)
 
 ### Dictionaries
 
@@ -34,4 +71,4 @@ Dictionary keywords are keys with truthy values:
 - "_delete"
   Removes the object mirrored in the original file
 - "_replace"
-  Replaces the object mirrored at the original file with itself (not including the keyword)
+  Replaces the object mirrored in the original file with itself (not including the keyword)
