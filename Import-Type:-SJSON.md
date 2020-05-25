@@ -18,7 +18,7 @@ This means that say you want to change a particular value, you must also constru
 We have to be careful about sequences (lua tables with no keys, implictly has numeric keys), but objects are relatively simple (think of lua tables with static keys).
 For objects we merely have to write an object that contains the key and value we want, but for sequences we probably do not want to overwrite everything that comes before a certain index so we have to use keywords.
 
-Eg this is the original sjson:
+For all the following, let's say this is the original sjson file we want to modify
 ```lua
 {
   Sequence = [
