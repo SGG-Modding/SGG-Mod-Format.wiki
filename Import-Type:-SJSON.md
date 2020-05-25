@@ -86,7 +86,7 @@ This will end up effectively deleting the keys `OtherKey` and `AnotherKey` becau
 ```
 This replaces the entire `Sequence` sequence with a sequence that only contains "newvalue".
 
-If we want to remove an index or key entirely, we cannot just set it to nil like we can in lua.
+If we want to remove an index or key entirely, we cannot just set it to nil like we can in lua.   
 You could replace the object it is contained within, but that can be dangerous and tedious if you only want to remove a few things and in different places.   
 Instead we have to set it to an object that contains the "_delete" keyword
 ```lua
