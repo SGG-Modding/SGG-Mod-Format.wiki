@@ -15,9 +15,6 @@ To make only the changes you want to make to an sjson file, the sjson file to be
 
 This means that say you want to change a particular value, you must also construct all of the sequences and objects this value is contained within, but you only need to contain the particular keys and indices that eventually contains the value you want to change.
 
-We have to be careful about sequences (lua tables with no keys, implictly has numeric keys), but objects are relatively simple (think of lua tables with static keys).
-For objects we merely have to write an object that contains the key and value we want, but for sequences we probably do not want to overwrite everything that comes before a certain index so we have to use keywords.
-
 For all the following, let's say this is the original sjson file we want to modify
 ```lua
 {
@@ -34,7 +31,10 @@ For all the following, let's say this is the original sjson file we want to modi
 }
 ```
 
-Then to change the value at `MyKey` to `"newvalue"`, this is the corresponding merge sjson
+We have to be careful about sequences (lua tables with no keys, implictly has numeric keys), but objects are relatively simple (think of lua tables with static keys).   
+For objects we merely have to write an object that contains the key and value we want, but for sequences we probably do not want to overwrite everything that comes before a certain index, so we have to use keywords.
+
+So to change the value at `MyKey` to `"newvalue"`, this is the corresponding merge sjson
 ```lua
 {
   Sequence = {
