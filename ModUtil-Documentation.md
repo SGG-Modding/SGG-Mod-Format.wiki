@@ -316,6 +316,18 @@ It is confirmed to work on both Pyre and Hades
 ### Hades Specific Contents
 <table>
 	<tr>
+		<td>ModUtil.Hades.PrintStackHeight</td>
+		<td>    
+			  Number of lines of text visible the next time a fresh print stack is created
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.Hades.PrintStackCapacity</td>
+		<td>    
+			  Number of lines of text stored in the buffer of the next fresh print stack created
+		</td>
+	</tr>
+	<tr>
 		<td>ModUtil.Hades.PrintStackChunks( text, linespan, delay, color, bgcol, fontsize, font, sound )</td>
 		<td>    
 			  Prints block/paragraph text to a list visible on a panel at the base of the screen. (Displays multiple prints at once)
