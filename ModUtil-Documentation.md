@@ -95,6 +95,18 @@ It is confirmed to work on both Pyre and Hades
 #### Data Functions:
 <table>
 	<tr>
+		<td>ModUtil.ToString( o )</td>
+		<td>    
+			  Returns recursive string representation of object	
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.ChunkText( text, chunkSize, maxChunks )</td>
+		<td>    
+			  Splits text into a table of lines so that the text fits in a certain size	
+		</td>
+	</tr>
+	<tr>
 		<td>ModUtil.InvertTable( Table )</td>
 		<td>    
 			  Takes a table and returns an inverse index of that table    	
@@ -298,7 +310,13 @@ It is confirmed to work on both Pyre and Hades
 ### Hades Specific Contents
 <table>
 	<tr>
-		<td>ModUtil.Hades.PrintStack( text, color, bgcol, delay, sound)</td>
+		<td>ModUtil.Hades.PrintStackChunks( text, linespan, delay, color, bgcol, fontsize, font, sound )</td>
+		<td>    
+			  Prints block/paragraph text to a list visible on a panel at the base of the screen. (Displays multiple prints at once)
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.Hades.PrintStack( text, delay, color, bgcol, fontsize, font, sound )</td>
 		<td>    
 			  Prints text to a list visible on a panel at the base of the screen. (Displays multiple prints at once)
 		</td>
