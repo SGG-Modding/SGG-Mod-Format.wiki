@@ -113,6 +113,12 @@ It is confirmed to work on both Pyre and Hades
 		</td>
 	</tr>
 	<tr>
+		<td>ModUtil.NewTable( Table, key )</td>
+		<td>    
+			  Creates a new empty table at Table[key] if there isn't already something there   
+		</td>
+	</tr>
+	<tr>
 		<td>ModUtil.SafeGet( Table, IndexArray )</td>
 		<td>    
 			  Takes a table and optionally an array of sequential indexes and gets the value at the end of the chain or nil if an index doesn't exist    
