@@ -95,9 +95,33 @@ It is confirmed to work on both Pyre and Hades
 #### Data Functions:
 <table>
 	<tr>
+		<td>ModUtil.ValueString( o )</td>
+		<td>    
+			  Returns string formated for displaying this object as the value of a table	
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.KeyString( o )</td>
+		<td>    
+			  Returns string formated for displaying this object as the key of a table
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.TableKeysString( o )</td>
+		<td>    
+			  Returns a string displaying the keys of the table
+		</td>
+	</tr>
+	<tr>
 		<td>ModUtil.ToString( o )</td>
 		<td>    
-			  Returns recursive string representation of object	
+			  Returns recursive string representation of object for display
+		</td>
+	</tr>
+	<tr>
+		<td>ModUtil.ToStringLimited( o, n, m, t, j )</td>
+		<td>    
+			  Returns string representation of object for display, if a table, up to n items from the m'th item, of type t[1+j], if table and t[2+j] extends beyond 1. (reduces the content of a table so it can be displayed)
 		</td>
 	</tr>
 	<tr>
