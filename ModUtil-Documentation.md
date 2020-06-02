@@ -121,7 +121,7 @@ It is confirmed to work on both Pyre and Hades
 	<tr>
 		<td>ModUtil.ToStringLimited( o, n, m, t, j )</td>
 		<td>    
-			  Returns string representation of object for display, if a table, up to n items from the m'th item, of type t[1+j], if table and t[2+j] extends beyond 1. (reduces the content of a table so it can be displayed)
+			  Returns string representation of object for display, reduced if a table: up to n items from the m'th item, of type t[1+j] or any if true, recurses for incrementing j if t permits.
 		</td>
 	</tr>
 	<tr>
