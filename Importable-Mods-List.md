@@ -1,4 +1,4 @@
-List of mods created in the [format](https://github.com/MagicGonads/sgg-mod-format/wiki/Format-Specification), able to be [imported](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder).
+List of mods created in the [format](https://github.com/MagicGonads/sgg-mod-format/wiki/Format-Specification), able to be [imported](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder).   
 Use them as reference for converting your mods and creating new mods.
 
 Mods marked with * currently rely on the old loader and need to be updated
