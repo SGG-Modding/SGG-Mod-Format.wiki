@@ -1,10 +1,16 @@
 To find your game directory on **Steam**:
 1. go to your steam library
 1. right click the game
-1. click "Properties..."
-1. in the "Local Files" tab:
-1. "Browse Local Files..."
+1. click `Properties...`
+1. in the `Local Files` tab:
+1. `Browse Local Files...`
 
+To find your game directory on **Epic Games**:
+1. launch the game
+1. find the game's process/application in *Task Manager*
+1. right click it
+1. click `Open File Location`
+1. on the navigation bar click the up arrow on the left
 ## Content Folder
 
 Within the `Content` folder inside the game directory (for example Hades):    
