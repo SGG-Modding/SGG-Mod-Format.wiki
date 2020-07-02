@@ -51,6 +51,3 @@ For any such payload for each file it edits, the importer is able to sort mods b
 The importer will mark any files it edits, and refreshes them with backed up files until an update replaces them, at which point it 'reacts' by incorporating the update's changes.   
 This reaction is not automatic though, it requires the user to re-run the program whenever this needs to happen.   
 The loader is able to be ran multiple times without causing issues so it encourages users to run it every now and then to resolve issues.
-
-A small caveat with the current importer is that if the importer edited a base file, and all mods that target that file are removed, it will not undo the payload to that base file because it is not directed to it by anything.
-In the future the importer will scan the backups and replace any files that have backups with the backup if they are marked as modified, regardless of if any mods target the file.
