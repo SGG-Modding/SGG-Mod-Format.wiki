@@ -38,6 +38,6 @@ There are limitations to this format:
   (sjson and xml are among incorporable asset files)
 1. It is not possible to add your own code to the middle of an existing function without overwriting it entirely   
   (use feature control and store the old reference to better manage this)
-1. Raw (umnergable) assets like images/audio/font seemingly can't be imported/swapped from within the code so would need to be swapped by a loader
+1. Raw (unmergable) assets like images/audio/font seemingly can't be imported/swapped from within the code so would need to be swapped by a loader
 
 It remains a priority to eliminate/mitigate them as soon as possible, however they will probably require intervention by the devs or patching the game executables.
