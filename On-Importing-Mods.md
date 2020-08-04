@@ -19,10 +19,10 @@ This is a page discussing the methods and motivations behind the format and its 
 1. ^ Multiple mods can edit the same base file without needing to be merged
 1. Mods are encouraged to be built in a way that makes them more customisable using standard configs.
 1. Feature Control means that compatibility issues can be partially resolved in a modular way.
-1. Updates will not force reinstallation of mods (may only mean that the import statement needs to be added back)
+1. Updates will not force reinstallation of mods (lua edits only)
 1. Updates will not force mods to update as often
 1. Mods do not need to include all the things that they did not edit from the base
-1. Mods can edit eachother
+1. Mods can edit eachother (when in default position)
 1. The loader can map sjson and xml files so many of the advantages for lua scripts also apply to that too:
    * Same capabilities as mapping data tables
    * Don't need to include things not edited from the base
