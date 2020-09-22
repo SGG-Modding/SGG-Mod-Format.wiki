@@ -1,5 +1,8 @@
 <table>
 	<tr>
+		<td><a href = "#sjson-structure">SJSON Structure</a></td>
+	</tr>    
+	<tr>
 		<td><a href = "#mirroring-structure">Mirroring Structure</a></td>
 	</tr>    
 	<tr>
@@ -9,7 +12,7 @@
 
 ---
 
-## Basic Structure
+## SJSON Structure
 
 Here's official documentation on the structure of [SJSON](https://bitsquid.blogspot.com/2009/10/simplified-json-notation.html) (Simplified [JSON](https://www.json.org/json-en.html))
 
