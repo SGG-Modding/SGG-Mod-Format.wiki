@@ -9,6 +9,10 @@
 
 ---
 
+## Basic Structure
+
+Here's official documentation on the structure of [SJSON](https://bitsquid.blogspot.com/2009/10/simplified-json-notation.html) (Simplified [JSON](https://www.json.org/json-en.html))
+
 ## Mirroring Structure
 
 To make only the changes you want to make to an sjson file, the sjson file to be merged must be constructed so it 'mirrors' the structure of the original file.
