@@ -54,6 +54,7 @@ Eg:
 
 `To` \<filenames\>   
 Sets any future payload commands to target these files   
+The filenames are specified by paths relative to the game's `Content` folder
 Defaults to the best generic choices for the game for lua scripts.   
 
 `Load` `Priority` \<N\>   
@@ -61,6 +62,8 @@ Sets the priority of future payload commands
 Default priority is 100, lower priority is loaded first.   
 
 ### Payload Commands
+
+All file paths in this section are relative to the folder the modfile is contained in
 
 `Import` \<files or folders\>  
 File Format: [Lua](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-LUA)   
