@@ -13,6 +13,7 @@ Mods marked with * currently rely on the old loader and need to be updated
 - [Bottle Fountain](https://www.nexusmods.com/hades/mods/28)
 - [Climb Of Sisyphus](https://www.nexusmods.com/hades/mods/29)
 - [Codex Menu](https://www.nexusmods.com/hades/mods/15)
+- [Ello's DPS Meter](https://www.nexusmods.com/hades/mods/49/)
 - [God Among Fish](https://www.nexusmods.com/hades/mods/30/)
 - [Loot Choice Extender](https://www.nexusmods.com/hades/mods/32)
 - [Magic's Edits](https://www.nexusmods.com/hades/mods/24)
