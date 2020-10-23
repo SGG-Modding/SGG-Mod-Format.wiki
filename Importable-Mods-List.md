@@ -21,7 +21,7 @@ Mods marked with * currently rely on an old importer version and need to be upda
 - [Loot Choice Extender](https://www.nexusmods.com/hades/mods/32)
 - [Magic's Edits](https://www.nexusmods.com/hades/mods/24)
 - [Skip Death Scene](https://www.nexusmods.com/hades/mods/17)
-- [SuperGodKeepsakes*](https://www.nexusmods.com/hades/mods/31)
+- [* SuperGodKeepsakes](https://www.nexusmods.com/hades/mods/31)
 - [Weapon Mastery](https://www.nexusmods.com/hades/mods/46/)
 - [WUPCR (Weapon Upgrade Cost Reducer)](https://www.nexusmods.com/hades/mods/3)
 
