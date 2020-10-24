@@ -22,6 +22,7 @@ Mods marked with * currently rely on an old importer version and need to be upda
 - [God Among Fish](https://www.nexusmods.com/hades/mods/30/)
 - [Loot Choice Extender](https://www.nexusmods.com/hades/mods/32)
 - [Magic's Edits](https://www.nexusmods.com/hades/mods/24)
+- [MoreDarknessForHeat](https://www.nexusmods.com/hades/mods/50)
 - [Room Modifier Chance Generation Modification](https://www.nexusmods.com/hades/mods/42)
 - [Skip Death Scene](https://www.nexusmods.com/hades/mods/17)
 - [* SuperGodKeepsakes](https://www.nexusmods.com/hades/mods/31)
