@@ -19,7 +19,7 @@ To find your game directory on **Steam**:
 1. in the "Local Files" tab:
 1. "Browse Local Files..."
 
-The Mod Importer requires [Python](https://www.python.org/downloads/) 3.4 or higher.
+The Mod Importer requires [Python](https://www.python.org/downloads/) 3.8 or higher.
 Install it with recommended/full settings.
 
 0. Install python and install the [SJSON module](https://github.com/MagicGonads/sgg-mod-format/wiki/The-Mod-Importer/#sjson-module) if you need it
