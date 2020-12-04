@@ -45,7 +45,7 @@ So to change the value at `MyKey` to `"newvalue"`, this is the corresponding mer
 ```lua
 {
   Sequence = {
-    "_sequence"
+    "_sequence" = true
     3 = {
       MyKey = "newvalue"
     }
