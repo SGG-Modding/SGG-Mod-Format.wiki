@@ -74,7 +74,7 @@ Instead of merging the keys and sub-keys and so forth, it will completely replac
 ```lua
 {
   Sequence = {
-    "_sequence"
+    "_sequence" = true
     3 = {
       "_replace" = 1
       MyKey = "newvalue"
@@ -100,7 +100,7 @@ Instead we have to set it to an object that contains the "_delete" keyword
 ```lua
 {
   Sequence = {
-    "_sequence"
+    "_sequence" = true
     3 = {
       MyKey = ["_delete"]
     }
