@@ -28,17 +28,11 @@ Install it with recommended/full settings.
 To use it to install mods, see [Installing Mods | The Mods Folder](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder)
 
 ### SJSON Module
-In order to work with mods that edit `.sjson` files, it will also require the [SJSON module](https://pypi.org/project/SJSON/#description).  
+In order to work with mods that edit `.sjson` files, it will also require the [SJSON module](https://github.com/MagicGonads/sgg-mod-format/tree/master/sjson).  
 If you never need these mods, you do not need to have the module.   
 
-Method 1: pip  
-1. open `cmd` or some other command shell
-2. enter the command `pip install sjson`   
-   (pip comes with the standard install of python)
-   
-Method 2: local
-1. Download [the module from nexus](https://www.nexusmods.com/hades/mods/26?tab=files&file_id=151)
-2. *Extract* `sjson.py` from the downloaded file and place it in the `Content` folder in your game directory
+1. Download [the module from nexus](https://www.nexusmods.com/hades/mods/26?tab=files&file_id=151) or [here](https://github.com/MagicGonads/sgg-mod-format/tree/master/sjson)
+2. Put the folder `sjson` in the `Content` folder in your game directory
 
 ## Features
 
