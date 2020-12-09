@@ -33,6 +33,12 @@ It is confirmed to work on both Pyre and Hades
 		</td>
 	</tr>
 	<tr>
+		<td>ModUtil.PerFunctionEnv </td><td> table</td>
+		<td>    
+			  List by mirrored index of duplicated function environments.
+		</td>
+	</tr>
+	<tr>
 		<td>ModUtil.Anchors </td><td> table</td>
 		<td>    
 			  Contains all the screen components that are created and managed by ModUtil and their data
