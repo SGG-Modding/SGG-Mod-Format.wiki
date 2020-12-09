@@ -284,17 +284,52 @@ It is confirmed to work on both Pyre and Hades
 			  ﻿﻿Restores the global function at the end of path to what it was before the latest wrap. Returns the current wrap.
 		</td>
 	</tr>
-</table> 
-
-#### Miscellaneous Functions
-<table>
 	<tr>
-		<td>ModUtil.RandomColor(rng)</td>
+		<td>﻿ModUtil.WrapWithinFunction( baseTable, indexArray, envIndexArray, wrapFunc, modObject )</td>
 		<td>    
-			  Returns a random color from Color table    	
+			  Wrap a function, so that you can insert code that runs before/after that function whenever
+		it's called from within a particular other function, and modify the return value if needed.
+		Generally, you should use ModUtil.WrapBaseWithinFunction for a more modder-friendly interface.
+		</td>
+		<td>
+		baseTable	- the base table for function and environment lookups (usually _G)
+		indexArray	- the list of indices identifying the function within with the wrap will apply
+		envIndexArray	- the list of indices identifying the function whose calls will be wrapped
+		wrapFunc	- the wrapping function
+		modObject	- (optional) the mod performing the wrapping, for debug purposes
 		</td>
 	</tr>
-</table>
+	<tr>
+		<td>﻿ModUtil.RewrapFunction( funcTable, IndexArray )</td>
+		<td>    
+			  ﻿Takes a function at the end of the index chain in the given table,﻿ iterates its the WrapCallback stack, reconstructing the wraps on top of a possibly changed base function.
+		</td>
+	</tr>
+	<tr>
+		<td>﻿ModUtil.UnwrapFunction( funcTable, IndexArray )</td>
+		<td>    
+			  ﻿﻿Restores the function at the end of the index chain in the given table to what it was before the latest wrap. Returns the current wrap.
+		</td>
+	</tr>
+	<tr>
+		<td>﻿ModUtil.WrapBaseFunction( baseFuncPath, wrapFunc, modObject )</td>
+		<td>    
+			  ﻿﻿Takes the path to a global function, a local function, and an optional global mod object and wraps the provided function around the base function, stores callbacks and retains the old references   
+		</td>
+	</tr>
+	</tr>
+		<td>﻿ModUtil.RewrapBaseFunction( baseFuncPath )</td>
+		<td>    
+			  ﻿﻿Takes the path to a global function, iterates over its WrapCallback stack, reconstructing the wraps on top of a possibly changed base function.
+		</td>
+	</tr>
+	<tr>
+		<td>﻿ModUtil.UnwrapBaseFunction( baseFuncPath )</td>
+		<td>    
+			  ﻿﻿Restores the global function at the end of path to what it was before the latest wrap. Returns the current wrap.
+		</td>
+	</tr>
+</table> 
 
 #### Management Functions
 <table>
