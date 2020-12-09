@@ -21,7 +21,7 @@ It is confirmed to work on both Pyre and Hades
 		</td>
 	</tr>
 	<tr>
-		<td>ModUtil.ModOverrides </td><td> table</td>
+		<td>ModUtil.Overrides </td><td> table</td>
 		<td>    
 			  List by mirrored index of information about mods that override the value.
 		</td>
