@@ -85,9 +85,9 @@ It is confirmed to work on both Pyre and Hades
 #### Setup Functions:
 <table>
 	<tr>
-		<td>ModUtil.RegisterMod( modName )</td>
+		<td>ModUtil.RegisterMod( modName, parent )</td>
 		<td>    
-			  Registers/creates a global table , adds it to save ignores, and tracks it.   	
+			  Registers/creates a global (or parent sub) table , adds it to save ignores, and tracks it.   	
 		</td>
 	</tr>
 	<tr>
