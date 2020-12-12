@@ -18,7 +18,6 @@ This is a page discussing the methods and motivations behind the format and its 
 1. Base lua files do not need to be overwritten aside from the one import statement
 1. ^ Multiple mods can edit the same base file without needing to be merged
 1. Mods are encouraged to be built in a way that makes them more customisable using standard configs.
-1. Feature Control means that compatibility issues can be partially resolved in a modular way.
 1. Updates will not force reinstallation of mods (lua edits only)
 1. Updates will not force mods to update as often
 1. Mods do not need to include all the things that they did not edit from the base
@@ -32,12 +31,7 @@ This is a page discussing the methods and motivations behind the format and its 
 ## Limitations
 
 There are limitations to this format:
-1. It is not possible to delete specific hook calls from the base files or other mod files   
-  (or overwrite/replace/modify specific hook calls)
-1. Changes to other asset files cannot be incorporated into this format directly    
-  (sjson and xml are among incorporable asset files)
-1. It is not possible to add your own code to the middle of an existing function without overwriting it entirely   
-  (use feature control and store the old reference to better manage this)
-1. Raw (unmergable) assets like images/audio/font seemingly can't be imported/swapped from within the code so would need to be swapped by a loader
+1. It is not possible to delete specific hook calls from the base files or other mod files without heuristics
+2. Not all file types are mergeable yet
 
 It remains a priority to eliminate/mitigate them as soon as possible, however they will probably require intervention by the devs or patching the game executables.
