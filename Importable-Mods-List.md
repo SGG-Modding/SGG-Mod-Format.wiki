@@ -10,7 +10,6 @@ Mods marked with * currently rely on an old importer version and need to be upda
 
 # Hades
 
-- [Add boon list to Daedalus Hammer codex entry](https://www.nexusmods.com/hades/mods/43)
 - [BonusDarknessLevels](https://www.nexusmods.com/hades/mods/33)
 - [Bottle Fountain](https://www.nexusmods.com/hades/mods/28)
 - [Climb Of Sisyphus](https://www.nexusmods.com/hades/mods/29)
@@ -24,6 +23,7 @@ Mods marked with * currently rely on an old importer version and need to be upda
 - [Loot Choice Extender](https://www.nexusmods.com/hades/mods/32)
 - [Magic's Edits](https://www.nexusmods.com/hades/mods/24)
 - [MoreDarknessForHeat](https://www.nexusmods.com/hades/mods/50)
+- [Pony's Quality Of Life](https://www.nexusmods.com/hades/mods/43)
 - [Room Modifier Chance Generation Modification](https://www.nexusmods.com/hades/mods/42)
 - [Skip Death Scene](https://www.nexusmods.com/hades/mods/17)
 - [* SuperGodKeepsakes](https://www.nexusmods.com/hades/mods/31)
