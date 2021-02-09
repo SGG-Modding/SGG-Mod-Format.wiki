@@ -1,5 +1,6 @@
 List of mods created in the [format](https://github.com/MagicGonads/sgg-mod-format/wiki/Format-Specification), able to be [imported](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder).   
 Use them as reference for converting your mods and creating new mods.
+This list is likely not exhaustive.
 
 Mods marked with * currently rely on an old importer version and need to be updated
 
