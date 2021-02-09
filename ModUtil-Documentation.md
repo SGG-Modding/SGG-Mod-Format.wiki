@@ -1,3 +1,5 @@
+**ModUtil is still undergoing many changes, this documentation has not yet been updated**
+
 Mod Utility is maintained [here](https://github.com/MagicGonads/sgg-mod-format/blob/master/Any/ModUtil) and mirrored at the [hades nexus](https://www.nexusmods.com/hades/mods/27)
 
 Mod Utility is used by the format for [mapping tables](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-LUA#mapping-tables) and [wrapping functions](https://github.com/MagicGonads/sgg-mod-format/wiki/Import-Type:-LUA#wrapping-functions) among other things.
