@@ -31,7 +31,7 @@ To use it to install mods, see [Installing Mods | The Mods Folder](https://githu
 In order to work with mods that edit `.sjson` files, it will also require the [SJSON module](https://github.com/MagicGonads/sgg-mod-format/tree/master/sjson).  
 If you never need these mods, you do not need to have the module.   
 
-1. Download [the module from nexus](https://www.nexusmods.com/hades/mods/26?tab=files&file_id=151) or [here](https://github.com/MagicGonads/sgg-mod-format/tree/master/sjson)
+1. Download [the module from nexus](https://www.nexusmods.com/hades/mods/26?tab=files) or [here](https://github.com/SGG-Modding/sjson)
 2. Put the folder `sjson` in the `Content` folder in your game directory
 
 ## Features
