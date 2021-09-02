@@ -52,7 +52,7 @@ ModUtil.RegisterMod( "modName" )
 ```
 Mods should use ModUtil whenever possible to maximise compatibility with other mods.
 
-It should be part of SaveIgnores so that functions defined in it don't get deleted when the game saves.    
+It should be part of SaveIgnores so that functions defined in it don't get deleted when the game saves (or worse: game crashes and save is bricked).    
 (And so that the table doesn't linger inside save data incorrectly indicating the mod is installed when it may not be)    
 
 You can add things to this object using
