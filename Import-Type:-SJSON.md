@@ -126,7 +126,7 @@ Sequence keywords are the values of the first entry:
 
 ### Dictionaries
 
-Dictionaries are marked by bracers (`{` and `}`)   
+Dictionaries are marked by braces (`{` and `}`)   
 Dictionary keywords are keys with truthy values:
 - "_sequence"   
   Ignores all keys that are not stringified positive integers.  
