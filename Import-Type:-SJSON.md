@@ -96,13 +96,13 @@ This replaces the entire `Sequence` sequence with a sequence that only contains 
 
 If we want to remove an index or key entirely, we cannot just set it to nil like we can in lua.   
 You could replace the object it is contained within, but that can be dangerous and tedious if you only want to remove a few things and in different places.   
-Instead we have to set it to an object that contains the "_delete" keyword
+Instead we have to set it to the "_delete" keyword
 ```lua
 {
   Sequence = {
     "_sequence" = true
     3 = {
-      MyKey = ["_delete"]
+      MyKey = "_delete"
     }
   }
 }
@@ -111,14 +111,16 @@ This will delete `MyKey` only
 
 ## Keywords
 
+General keywords are the entire values:
+- "_delete"
+  Removes the position mirrored in the original file
+
 ### Sequences
 
 Sequences are marked by brackets (`[` and `]`)   
 Sequence keywords are the values of the first entry:
 - "_append"   
   Adds all its entries to the end of the sequence mirrored in the original file (if it is a sequence)
-- "_delete"
-  Removes the position mirrored in the original file
 - "_replace"
   Replaces the container mirrored in the original file with itself (not including the keyword)
 
@@ -129,7 +131,5 @@ Dictionary keywords are keys with truthy values:
 - "_sequence"   
   Ignores all keys that are not stringified positive integers.  
   Keys that are positive integers are mapped to the entry at the integer value of the key in the sequence mirrored in the original file
-- "_delete"
-  Removes the position mirrored in the original file
 - "_replace"
   Replaces the container mirrored in the original file with itself (not including the keyword)
