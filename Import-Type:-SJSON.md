@@ -113,7 +113,7 @@ This will delete `MyKey` only
 
 General keywords are the entire values:
 - "_delete"
-  Removes the position mirrored in the original file
+  Removes the (key at the) position mirrored in the original file
 
 ### Sequences
 
