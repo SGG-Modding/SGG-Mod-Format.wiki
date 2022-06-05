@@ -1,3 +1,12 @@
+## Table of Contents
+
+* <a href="#general-info">General Info</a>
+* <a href="#sample-modfiles">Sample Modfiles</a>
+* <a href="#commands">Commands</a>
+* <a href="#payload-commands">Payload Commands</a>
+
+## General Info
+
 A modfile can be any plaintext file, but would typically be a `.txt`  
 
 Mods that are directly imported by the importer need to have a `modfile.txt` in its [Mod Folder](https://github.com/MagicGonads/sgg-mod-format/wiki/Installing-Mods-%7C-The-Mods-Folder)   
@@ -17,10 +26,22 @@ Any modfile is read with the following rules:
 1. `,` acts like a space and are interchangable
 1. Indentation and excess spacing is ignored
 
+## Sample Modfiles
 
 The simplest file to import all the lua scripts in the folder `Scripts` in your mod's folder:   
 ```
 Import "Scripts"
+```
+
+A more complex modfile using multiple commands may look something like this:
+```
+Import "MyScript.lua"
+
+To "Scripts/EncounterData.lua"
+Import "encounterdata.lua"
+
+To "Game/Obstacles/Backgrounds.sjson"
+SJSON "MyBackgrounds.sjson"
 ```
 
 The generic anatomy of a modfile may look something like this:
@@ -44,7 +65,7 @@ Load Priority <N>
 Include <optional modules>
 ```
 
-### Commands
+## Commands
 
 `Include` \<filenames\>    
 Parses the files as modfiles, executes everything in them in order before continuing to other commands.   
@@ -61,7 +82,7 @@ Defaults to the best generic choices for the game for lua scripts.
 Sets the priority of future payload commands   
 Default priority is 100, lower priority is loaded first.   
 
-### Payload Commands
+## Payload Commands
 
 All file paths in this section are relative to the folder the modfile is contained in
 
