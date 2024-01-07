@@ -6,5 +6,6 @@ Links
 [Mod List](https://github.com/MagicGonads/sgg-mod-format/wiki/Importable-Mods-List)    
 [ModUtil](https://github.com/SGG-Modding/sgg-mod-modutil/wiki/Documentation)   
 ### Hades
-[Nexus](https://www.nexusmods.com/hades/)   
-[Modding Discord](https://discord.gg/KuMbyrN)
+[Nexus](https://www.nexusmods.com/hades/)     
+[Modding Discord](https://discord.gg/KuMbyrN)    
+[Hades Modding Wiki](https://github.com/SGG-Modding/Hades-Modding-Wiki/wiki)     
