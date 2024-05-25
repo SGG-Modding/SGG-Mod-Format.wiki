@@ -25,11 +25,11 @@
 ---
 ## Importing
 
-SuperGiantGames' lua allows us to use the `Import` keyword like so: `Import "filepath/luafilename.lua"`  
-All of their games since `Transistor` have a certain lua or lua parsed script file which imports and uses a lot of other scripts.   
-* Transistor: `AllCampaignScripts.txt`
+Supergiant Games' lua allows us to use the `Import` keyword like so: `Import "filepath/luafilename.lua"`  
+All of their games since `Pyre` have a certain lua or lua parsed script file which imports and uses a lot of other scripts.   
 * Pyre: `Campaign.lua` and `MPScripts.lua`
-* Hades: `RoomManager.lua`    
+* Hades: `RoomManager.lua`
+* Hades II: `RoomLogic.lua`    
 
 We can add an import statement to the end of that script in order to load the modded script file.   
 The only challenge is implementing all our desired changes from outside of the source.
@@ -48,7 +48,7 @@ SaveIgnores["modName"] = true
 
 Instead if you are using ModUtil do:
 ```lua
-ModUtil.RegisterMod( "modName" )
+ModUtil.Mod.Register( "modName" )
 ```
 Mods should use ModUtil whenever possible to maximise compatibility with other mods.
 
@@ -158,7 +158,7 @@ OnAnyLoad{ doMakeEdit }
 ```
 Or, using ModUtil:
 ```lua
-ModUtil.RegisterMod("MyMod")
+ModUtil.Mod.Register("MyMod")
 local config = {
   healthmult = 2
 }
@@ -177,13 +177,13 @@ Many times we only want to edit parts of data nested into tables in various plac
 [ModUtil](https://github.com/MagicGonads/sgg-mod-format/blob/master/Any/ModUtil.lua) provides functions we can use to safely edit these tables only changing what we want to change and leaving the rest intact to be as compatible and concise as possible.       
 (The benefits of this method are more tangible the more edits you want to do at once)
 
-For changing (not deleting) values, we use `ModUtil.MapSetTable(InTable, SetTable)`.    
+For changing (not deleting) values, we use `ModUtil.Path.Table.Merge(InTable, SetTable)`.    
 For every key in the SetTable, the corresponding key in InTable will have the value set to the value in SetTable.     
-(If you want to entirely overwrite a value that was originally a table with another table you need to first set it to nil using MapNilTable shown later)
+(If you want to entirely overwrite a value that was originally a table with another table you need to first set it to nil using Path.Table.NilMerge shown later)
 
 It would look something like this:
 ```lua
-ModUtil.MapSetTable( BaseTable, {
+ModUtil.Path.Table.Merge( BaseTable, {
     BaseTableKey1 = SetTableValue1
     BaseTableKey2 = {
         BaseTableValue2Key1 = SetTableValue2Value1,
@@ -195,7 +195,7 @@ ModUtil.MapSetTable( BaseTable, {
 
 For example:
 ```lua
-ModUtil.MapSetTable( HeroData, {
+ModUtil.Path.Table.Merge( HeroData, {
     DefaultHero = {
         MaxHealthMultiplier = 2,
         MaxHealth = 150,
@@ -206,13 +206,13 @@ ModUtil.MapSetTable( HeroData, {
 ```
 (Changes multiple default hero stats without needing to copy the rest of the table out from the original file)
 
-If we wish to delete values (set them to nil), then we must use `ModUtil.MapNilTable(InTable, NilTable)`.    
+If we wish to delete values (set them to nil), then we must use `ModUtil.Path.Table.NilMerge(InTable, NilTable)`.    
 Because keys in tables that have the value nil do not get looped over and so won't be mapped to InTable.
 Instead we give some true values to the key we want to set to nil in a NilTable.
 
 It would look something like this:   
 ```lua
-ModUtil.MapNilTable( BaseTable, {
+ModUtil.Path.Table.NilMerge( BaseTable, {
     BaseTableKey1 = true
     BaseTableKey2 = {
         BaseTableValue2Key1 = true,
@@ -223,16 +223,16 @@ ModUtil.MapNilTable( BaseTable, {
 ```
 
 Every key that has a true value (not nil or false) in the NilTable provided will be set to nil in the InTable.    
-You should use MapNilTable before MapSetTable if you want to completely overwrite nested tables with your own tables.    
+You should use Path.Table.NilMerge before Path.Table.Merge if you want to completely overwrite nested tables with your own tables.    
 
 For example:
 ```lua
-ModUtil.MapNilTable( HeroData, {
+ModUtil.Path.Table.NilMerge( HeroData, {
     DefaultHero = {
         HardModeForcedMetaUpgrades = true,
     }
 })
-ModUtil.MapSetTable( HeroData, {
+ModUtil.Path.Table.Merge( HeroData, {
     DefaultHero = {
         HardModeForcedMetaUpgrades = {},
     }
@@ -245,7 +245,7 @@ If the table you are mapping isn't loaded by the time your mod is loaded, you ca
 For Example:
 ```lua
 local function doSetSkellyHealth()
-    ModUtil.MapSetTable( UnitSetData.Enemies, {
+    ModUtil.Path.Table.Merge( UnitSetData.Enemies, {
         TrainingMelee = {
             MaxHealth = 10000,
         },
@@ -259,7 +259,7 @@ OnAnyLoad{ doSetSkellyHealth }
 Mod Utility provides a standard shorthand for this with `ModUtil.LoadOnce( triggerFunction )`
 ```lua
 ModUtil.LoadOnce( function()
-    ModUtil.MapSetTable( UnitSetData.Enemies, {
+    ModUtil.Path.Table.Merge( UnitSetData.Enemies, {
         TrainingMelee = {
             MaxHealth = 10000,
         },
@@ -279,11 +279,11 @@ There is a very particular way to do this which is optimum if:
 Then you can create a bunch of local copies of these base functions and then override their global functions.     
 So might look a bit like:    
 ```lua
-local baseBaseFunctionCall = BaseFunctionCall -- local copy of the base function
-function BaseFunctionCall( ... ) -- overwrite the base function (global)
-	preBaseFunctionCall( ... ) -- your code here to be executed BEFORE the original call
-	baseBaseFunctionCall( ... ) -- call the copied base function to preserve the call
-        postBaseFunctionCall( ... ) -- your code here to be executed AFTER the original call
+local basebasetionCall = basetionCall -- local copy of the base function
+function basetionCall( ... ) -- overwrite the base function (global)
+	prebasetionCall( ... ) -- your code here to be executed BEFORE the original call
+	basebasetionCall( ... ) -- call the copied base function to preserve the call
+        postbasetionCall( ... ) -- your code here to be executed AFTER the original call
 end
 ```
 
@@ -317,21 +317,21 @@ end
 One drawback of wrapping your functions means that another mod can't edit your changes without also overriding the original function.    
 If you want a mod to be able to modify your changes safely then you should allow a module to keep track of all the wrappings that happen.
 
-If you are using ModUtil use `ModUtil.WrapBaseFunction( baseFuncName, wrapFunc, modObject )`:   
+If you are using ModUtil use `ModUtil.Path.Wrap( baseName, wrapFunc, modObject )`:   
 ```lua
-ModUtil.WrapBaseFunction( baseFuncName, 
-	function( baseFunc, ... )
+ModUtil.Path.Wrap( baseName, 
+	function( base, ... )
 		-- can return at any point
-		... -- do stuff with baseFunc and the variables from the baseFunc
-        	-- should call baseFunc and capture its return at least once somewhere
+		... -- do stuff with base and the variables from the base
+        	-- should call base and capture its return at least once somewhere
 	end,
 modObject )
 ```
 For example:
 ```lua
-ModUtil.WrapBaseFunction( "HasResource", function(baseFunc, name, amount )
+ModUtil.Path.Wrap( "HasResource", function(base, name, amount )
 	ModUtil.Hades.PrintStack( amount.." of "..name, Color.Green, Color.Black, 1 )
-	return baseFunc(name, amount)
+	return base(name, amount)
 end, LoadTest)
 ```
 (Displays in a list the resource and amount checked when a function compares your resources)
